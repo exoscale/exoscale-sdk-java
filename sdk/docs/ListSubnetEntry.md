@@ -8,14 +8,15 @@ Subnet
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**id** | **UUID** |  |  [optional] |
-|**name** | **String** |  |  [optional] |
 |**description** | **String** |  |  [optional] |
-|**createdAt** | **OffsetDateTime** |  |  [optional] |
-|**addressfamily** | [**AddressfamilyEnum**](#AddressfamilyEnum) | Whether the subnet supports IPv4 and/or IPv6 |  [optional] |
-|**addressSpace** | [**AddressSpaceEnum**](#AddressSpaceEnum) | Whether the subnet is private or public |  [optional] |
-|**ipv4Block** | **String** | Subnet ipv4 CIDR |  [optional] |
 |**labels** | **Map&lt;String, String&gt;** |  |  [optional] |
+|**ipv6Block** | **String** | [BETA] Subnet ipv6 CIDR, empty string if the subnet has no IPv6 block |  [optional] |
+|**name** | **String** |  |  [optional] |
+|**ipv4Block** | **String** | Subnet ipv4 CIDR, empty string if the subnet has no IPv4 block |  [optional] |
+|**addressfamily** | [**AddressfamilyEnum**](#AddressfamilyEnum) | Whether the subnet supports IPv4 and/or IPv6. &#x60;inet6&#x60; and &#x60;dual&#x60; are in private beta |  [optional] |
+|**addressSpace** | [**AddressSpaceEnum**](#AddressSpaceEnum) | Whether the subnet is private or public |  [optional] |
+|**id** | **UUID** |  |  [optional] |
+|**createdAt** | **OffsetDateTime** |  |  [optional] |
 
 
 
@@ -25,6 +26,7 @@ Subnet
 |---- | -----|
 | INET4 | &quot;inet4&quot; |
 | DUAL | &quot;dual&quot; |
+| INET6 | &quot;inet6&quot; |
 
 
 

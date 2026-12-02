@@ -62,4 +62,12 @@ public class SubnetInstancesInnerTest {
         // TODO: test ipv4
     }
 
+    /**
+     * Test the property 'ipv6'
+     */
+    @Test
+    public void ipv6Test() {
+        // TODO: test ipv6
+    }
+
 }

@@ -4193,7 +4193,9 @@ paths:
       - exoscale
       x-accepts: application/json
     post:
-      description: ""
+      description: Create a Subnet in a VPC. Only the `inet4` address family is generally
+        available. The `inet6` and `dual` address families (and the `ipv6-block` field)
+        are in private beta.
       operationId: create-subnet
       parameters:
       - explode: false
@@ -12340,9 +12342,11 @@ components:
         ipv4-block: ipv4-block
         instances:
         - ipv4: ipv4
+          ipv6: ipv6
           name: name
           id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
         - ipv4: ipv4
+          ipv6: ipv6
           name: name
           id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
         address-space: private
@@ -12350,6 +12354,7 @@ components:
         addressfamily: inet4
         description: description
         created-at: 2000-01-23T04:56:07.000+00:00
+        ipv6-block: ipv6-block
         id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
         labels:
           key: labels
@@ -12361,18 +12366,24 @@ components:
           additionalProperties:
             type: string
           type: object
+        ipv6-block:
+          description: "[BETA] Subnet ipv6 CIDR, empty string if the subnet has no\
+            \ IPv6 block"
+          type: string
         name:
           maxLength: 255
           minLength: 1
           type: string
         ipv4-block:
-          description: Subnet ipv4 CIDR
+          description: "Subnet ipv4 CIDR, empty string if the subnet has no IPv4 block"
           type: string
         addressfamily:
-          description: Whether the subnet support IPv4 and/or IPv6
+          description: Whether the subnet supports IPv4 and/or IPv6. `inet6` and `dual`
+            are in private beta
           enum:
           - inet4
           - dual
+          - inet6
           type: string
         address-space:
           description: Whether the subnet is private or public
@@ -13408,41 +13419,48 @@ components:
         addressfamily: inet4
         description: description
         created-at: 2000-01-23T04:56:07.000+00:00
+        ipv6-block: ipv6-block
         id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
         labels:
           key: labels
       properties:
-        id:
-          format: uuid
+        description:
+          maxLength: 4096
+          type: string
+        labels:
+          additionalProperties:
+            type: string
+          type: object
+        ipv6-block:
+          description: "[BETA] Subnet ipv6 CIDR, empty string if the subnet has no\
+            \ IPv6 block"
           type: string
         name:
           maxLength: 255
           minLength: 1
           type: string
-        description:
-          maxLength: 4096
-          type: string
-        created-at:
-          format: date-time
+        ipv4-block:
+          description: "Subnet ipv4 CIDR, empty string if the subnet has no IPv4 block"
           type: string
         addressfamily:
-          description: Whether the subnet supports IPv4 and/or IPv6
+          description: Whether the subnet supports IPv4 and/or IPv6. `inet6` and `dual`
+            are in private beta
           enum:
           - inet4
           - dual
+          - inet6
           type: string
         address-space:
           description: Whether the subnet is private or public
           enum:
           - private
           type: string
-        ipv4-block:
-          description: Subnet ipv4 CIDR
+        id:
+          format: uuid
           type: string
-        labels:
-          additionalProperties:
-            type: string
-          type: object
+        created-at:
+          format: date-time
+          type: string
       type: object
     dbaas-service-logs:
       example:
@@ -17240,9 +17258,11 @@ components:
             name: name
             subnets:
             - ipv4: ipv4
+              ipv6: ipv6
               name: name
               id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
             - ipv4: ipv4
+              ipv6: ipv6
               name: name
               id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
             id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
@@ -20491,9 +20511,11 @@ components:
           name: name
           subnets:
           - ipv4: ipv4
+            ipv6: ipv6
             name: name
             id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
           - ipv4: ipv4
+            ipv6: ipv6
             name: name
             id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
           id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
@@ -24080,9 +24102,11 @@ components:
             name: name
             subnets:
             - ipv4: ipv4
+              ipv6: ipv6
               name: name
               id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
             - ipv4: ipv4
+              ipv6: ipv6
               name: name
               id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
             id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
@@ -24166,9 +24190,11 @@ components:
             name: name
             subnets:
             - ipv4: ipv4
+              ipv6: ipv6
               name: name
               id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
             - ipv4: ipv4
+              ipv6: ipv6
               name: name
               id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
             id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
@@ -26970,9 +26996,11 @@ components:
               name: name
               subnets:
               - ipv4: ipv4
+                ipv6: ipv6
                 name: name
                 id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
               - ipv4: ipv4
+                ipv6: ipv6
                 name: name
                 id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
               id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
@@ -27056,9 +27084,11 @@ components:
               name: name
               subnets:
               - ipv4: ipv4
+                ipv6: ipv6
                 name: name
                 id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
               - ipv4: ipv4
+                ipv6: ipv6
                 name: name
                 id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
               id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
@@ -27146,9 +27176,11 @@ components:
               name: name
               subnets:
               - ipv4: ipv4
+                ipv6: ipv6
                 name: name
                 id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
               - ipv4: ipv4
+                ipv6: ipv6
                 name: name
                 id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
               id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
@@ -27232,9 +27264,11 @@ components:
               name: name
               subnets:
               - ipv4: ipv4
+                ipv6: ipv6
                 name: name
                 id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
               - ipv4: ipv4
+                ipv6: ipv6
                 name: name
                 id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
               id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
@@ -28166,8 +28200,12 @@ components:
         instance:
           $ref: '#/components/schemas/instance-ref'
         ipv4:
-          description: An optional IPv4 address assign to the instance
+          description: An optional IPv4 address to assign to the instance
           format: ipv4
+          type: string
+        ipv6:
+          description: "[BETA] An optional IPv6 address to assign to the instance"
+          format: ipv6
           type: string
       required:
       - instance
@@ -29682,6 +29720,7 @@ components:
           addressfamily: inet4
           description: description
           created-at: 2000-01-23T04:56:07.000+00:00
+          ipv6-block: ipv6-block
           id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
           labels:
             key: labels
@@ -29691,6 +29730,7 @@ components:
           addressfamily: inet4
           description: description
           created-at: 2000-01-23T04:56:07.000+00:00
+          ipv6-block: ipv6-block
           id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
           labels:
             key: labels
@@ -29716,8 +29756,11 @@ components:
             type: string
           type: object
         addressfamily:
-          description: Whether the subnet supports IPv4 and/or IPv6
+          description: Whether the subnet supports IPv4 and/or IPv6. Only `inet4`
+            is generally available; `inet6` and `dual` are in private beta
           enum:
+          - inet6
+          - dual
           - inet4
           type: string
         address-space:
@@ -29726,8 +29769,14 @@ components:
           - private
           type: string
         ipv4-block:
-          description: Subnet ipv4 CIDR. Must not overlap with other CIDRs of this
-            VPC
+          description: Subnet ipv4 CIDR. Required for inet4 and dual subnets. Must
+            be in a private range (RFC 1918) and must not overlap with other CIDRs
+            of this VPC
+          type: string
+        ipv6-block:
+          description: "[BETA] Subnet ipv6 CIDR. Required for inet6 and dual subnets.\
+            \ Must be within fd00::/8 (RFC 4193), with a prefix length of at most\
+            \ 64, and must not overlap with other CIDRs of this VPC"
           type: string
       required:
       - address-space
@@ -30331,9 +30380,11 @@ components:
               name: name
               subnets:
               - ipv4: ipv4
+                ipv6: ipv6
                 name: name
                 id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
               - ipv4: ipv4
+                ipv6: ipv6
                 name: name
                 id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
               id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
@@ -30427,9 +30478,11 @@ components:
               name: name
               subnets:
               - ipv4: ipv4
+                ipv6: ipv6
                 name: name
                 id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
               - ipv4: ipv4
+                ipv6: ipv6
                 name: name
                 id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
               id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
@@ -33626,6 +33679,10 @@ components:
           description: Instance IPv4. Random one if unset
           format: ipv4
           type: string
+        ipv6:
+          description: "[BETA] Instance IPv6. Random one if unset"
+          format: ipv6
+          type: string
       required:
       - id
       type: object
@@ -34236,6 +34293,7 @@ components:
       description: Subnet attachments
       example:
         ipv4: ipv4
+        ipv6: ipv6
         name: name
         id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
       properties:
@@ -34245,8 +34303,14 @@ components:
         name:
           type: string
         ipv4:
-          description: The ipv4 associated with the instance in this subnet
+          description: "The ipv4 associated with the instance in this subnet, empty\
+            \ string if the subnet has no IPv4 block"
           format: ipv4
+          type: string
+        ipv6:
+          description: "[BETA] The ipv6 associated with the instance in this subnet,\
+            \ empty string if the subnet has no IPv6 block"
+          format: ipv6
           type: string
       type: object
     dbaas_endpoint_rsyslog_input_update_settings:
@@ -35649,6 +35713,7 @@ components:
       description: VPC subnet
       example:
         ipv4: ipv4
+        ipv6: ipv6
         name: name
         id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
       properties:
@@ -35660,8 +35725,14 @@ components:
           description: VPC subnet name
           type: string
         ipv4:
-          description: Instance Subnet ipv4 address
+          description: "Instance Subnet ipv4 address, empty string if the subnet has\
+            \ no IPv4 block"
           format: ipv4
+          type: string
+        ipv6:
+          description: "[BETA] Instance Subnet ipv6 address, empty string if the subnet\
+            \ has no IPv6 block"
+          format: ipv6
           type: string
       type: object
     instance_vpc:
@@ -35670,9 +35741,11 @@ components:
         name: name
         subnets:
         - ipv4: ipv4
+          ipv6: ipv6
           name: name
           id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
         - ipv4: ipv4
+          ipv6: ipv6
           name: name
           id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
         id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91

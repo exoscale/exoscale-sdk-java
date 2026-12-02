@@ -42,11 +42,27 @@ public class ListSubnetEntryTest {
     }
 
     /**
-     * Test the property 'id'
+     * Test the property 'description'
      */
     @Test
-    public void idTest() {
-        // TODO: test id
+    public void descriptionTest() {
+        // TODO: test description
+    }
+
+    /**
+     * Test the property 'labels'
+     */
+    @Test
+    public void labelsTest() {
+        // TODO: test labels
+    }
+
+    /**
+     * Test the property 'ipv6Block'
+     */
+    @Test
+    public void ipv6BlockTest() {
+        // TODO: test ipv6Block
     }
 
     /**
@@ -58,19 +74,11 @@ public class ListSubnetEntryTest {
     }
 
     /**
-     * Test the property 'description'
+     * Test the property 'ipv4Block'
      */
     @Test
-    public void descriptionTest() {
-        // TODO: test description
-    }
-
-    /**
-     * Test the property 'createdAt'
-     */
-    @Test
-    public void createdAtTest() {
-        // TODO: test createdAt
+    public void ipv4BlockTest() {
+        // TODO: test ipv4Block
     }
 
     /**
@@ -90,19 +98,19 @@ public class ListSubnetEntryTest {
     }
 
     /**
-     * Test the property 'ipv4Block'
+     * Test the property 'id'
      */
     @Test
-    public void ipv4BlockTest() {
-        // TODO: test ipv4Block
+    public void idTest() {
+        // TODO: test id
     }
 
     /**
-     * Test the property 'labels'
+     * Test the property 'createdAt'
      */
     @Test
-    public void labelsTest() {
-        // TODO: test labels
+    public void createdAtTest() {
+        // TODO: test createdAt
     }
 
 }

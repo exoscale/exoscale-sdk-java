@@ -36,36 +36,42 @@ import com.fasterxml.jackson.annotation.JsonPropertyOrder;
  * Subnet
  */
 @JsonPropertyOrder({
-  ListSubnetEntry.JSON_PROPERTY_ID,
-  ListSubnetEntry.JSON_PROPERTY_NAME,
   ListSubnetEntry.JSON_PROPERTY_DESCRIPTION,
-  ListSubnetEntry.JSON_PROPERTY_CREATED_AT,
+  ListSubnetEntry.JSON_PROPERTY_LABELS,
+  ListSubnetEntry.JSON_PROPERTY_IPV6_BLOCK,
+  ListSubnetEntry.JSON_PROPERTY_NAME,
+  ListSubnetEntry.JSON_PROPERTY_IPV4_BLOCK,
   ListSubnetEntry.JSON_PROPERTY_ADDRESSFAMILY,
   ListSubnetEntry.JSON_PROPERTY_ADDRESS_SPACE,
-  ListSubnetEntry.JSON_PROPERTY_IPV4_BLOCK,
-  ListSubnetEntry.JSON_PROPERTY_LABELS
+  ListSubnetEntry.JSON_PROPERTY_ID,
+  ListSubnetEntry.JSON_PROPERTY_CREATED_AT
 })
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.4.0")
 public class ListSubnetEntry {
-  public static final String JSON_PROPERTY_ID = "id";
-  private UUID id;
+  public static final String JSON_PROPERTY_DESCRIPTION = "description";
+  private String description;
+
+  public static final String JSON_PROPERTY_LABELS = "labels";
+  private Map<String, String> labels = new HashMap<>();
+
+  public static final String JSON_PROPERTY_IPV6_BLOCK = "ipv6-block";
+  private String ipv6Block;
 
   public static final String JSON_PROPERTY_NAME = "name";
   private String name;
 
-  public static final String JSON_PROPERTY_DESCRIPTION = "description";
-  private String description;
-
-  public static final String JSON_PROPERTY_CREATED_AT = "created-at";
-  private OffsetDateTime createdAt;
+  public static final String JSON_PROPERTY_IPV4_BLOCK = "ipv4-block";
+  private String ipv4Block;
 
   /**
-   * Whether the subnet supports IPv4 and/or IPv6
+   * Whether the subnet supports IPv4 and/or IPv6. &#x60;inet6&#x60; and &#x60;dual&#x60; are in private beta
    */
   public enum AddressfamilyEnum {
     INET4("inet4"),
     
-    DUAL("dual");
+    DUAL("dual"),
+    
+    INET6("inet6");
 
     private String value;
 
@@ -133,37 +139,95 @@ public class ListSubnetEntry {
   public static final String JSON_PROPERTY_ADDRESS_SPACE = "address-space";
   private AddressSpaceEnum addressSpace;
 
-  public static final String JSON_PROPERTY_IPV4_BLOCK = "ipv4-block";
-  private String ipv4Block;
+  public static final String JSON_PROPERTY_ID = "id";
+  private UUID id;
 
-  public static final String JSON_PROPERTY_LABELS = "labels";
-  private Map<String, String> labels = new HashMap<>();
+  public static final String JSON_PROPERTY_CREATED_AT = "created-at";
+  private OffsetDateTime createdAt;
 
   public ListSubnetEntry() { 
   }
 
-  public ListSubnetEntry id(UUID id) {
-    this.id = id;
+  public ListSubnetEntry description(String description) {
+    this.description = description;
     return this;
   }
 
    /**
-   * Get id
-   * @return id
+   * Get description
+   * @return description
   **/
   @javax.annotation.Nullable
-  @JsonProperty(JSON_PROPERTY_ID)
+  @JsonProperty(JSON_PROPERTY_DESCRIPTION)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
 
-  public UUID getId() {
-    return id;
+  public String getDescription() {
+    return description;
   }
 
 
-  @JsonProperty(JSON_PROPERTY_ID)
+  @JsonProperty(JSON_PROPERTY_DESCRIPTION)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-  public void setId(UUID id) {
-    this.id = id;
+  public void setDescription(String description) {
+    this.description = description;
+  }
+
+
+  public ListSubnetEntry labels(Map<String, String> labels) {
+    this.labels = labels;
+    return this;
+  }
+
+  public ListSubnetEntry putLabelsItem(String key, String labelsItem) {
+    if (this.labels == null) {
+      this.labels = new HashMap<>();
+    }
+    this.labels.put(key, labelsItem);
+    return this;
+  }
+
+   /**
+   * Get labels
+   * @return labels
+  **/
+  @javax.annotation.Nullable
+  @JsonProperty(JSON_PROPERTY_LABELS)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public Map<String, String> getLabels() {
+    return labels;
+  }
+
+
+  @JsonProperty(JSON_PROPERTY_LABELS)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+  public void setLabels(Map<String, String> labels) {
+    this.labels = labels;
+  }
+
+
+  public ListSubnetEntry ipv6Block(String ipv6Block) {
+    this.ipv6Block = ipv6Block;
+    return this;
+  }
+
+   /**
+   * [BETA] Subnet ipv6 CIDR, empty string if the subnet has no IPv6 block
+   * @return ipv6Block
+  **/
+  @javax.annotation.Nullable
+  @JsonProperty(JSON_PROPERTY_IPV6_BLOCK)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public String getIpv6Block() {
+    return ipv6Block;
+  }
+
+
+  @JsonProperty(JSON_PROPERTY_IPV6_BLOCK)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+  public void setIpv6Block(String ipv6Block) {
+    this.ipv6Block = ipv6Block;
   }
 
 
@@ -192,53 +256,28 @@ public class ListSubnetEntry {
   }
 
 
-  public ListSubnetEntry description(String description) {
-    this.description = description;
+  public ListSubnetEntry ipv4Block(String ipv4Block) {
+    this.ipv4Block = ipv4Block;
     return this;
   }
 
    /**
-   * Get description
-   * @return description
+   * Subnet ipv4 CIDR, empty string if the subnet has no IPv4 block
+   * @return ipv4Block
   **/
   @javax.annotation.Nullable
-  @JsonProperty(JSON_PROPERTY_DESCRIPTION)
+  @JsonProperty(JSON_PROPERTY_IPV4_BLOCK)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
 
-  public String getDescription() {
-    return description;
+  public String getIpv4Block() {
+    return ipv4Block;
   }
 
 
-  @JsonProperty(JSON_PROPERTY_DESCRIPTION)
+  @JsonProperty(JSON_PROPERTY_IPV4_BLOCK)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-  public void setDescription(String description) {
-    this.description = description;
-  }
-
-
-  public ListSubnetEntry createdAt(OffsetDateTime createdAt) {
-    this.createdAt = createdAt;
-    return this;
-  }
-
-   /**
-   * Get createdAt
-   * @return createdAt
-  **/
-  @javax.annotation.Nullable
-  @JsonProperty(JSON_PROPERTY_CREATED_AT)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public OffsetDateTime getCreatedAt() {
-    return createdAt;
-  }
-
-
-  @JsonProperty(JSON_PROPERTY_CREATED_AT)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-  public void setCreatedAt(OffsetDateTime createdAt) {
-    this.createdAt = createdAt;
+  public void setIpv4Block(String ipv4Block) {
+    this.ipv4Block = ipv4Block;
   }
 
 
@@ -248,7 +287,7 @@ public class ListSubnetEntry {
   }
 
    /**
-   * Whether the subnet supports IPv4 and/or IPv6
+   * Whether the subnet supports IPv4 and/or IPv6. &#x60;inet6&#x60; and &#x60;dual&#x60; are in private beta
    * @return addressfamily
   **/
   @javax.annotation.Nullable
@@ -292,61 +331,53 @@ public class ListSubnetEntry {
   }
 
 
-  public ListSubnetEntry ipv4Block(String ipv4Block) {
-    this.ipv4Block = ipv4Block;
+  public ListSubnetEntry id(UUID id) {
+    this.id = id;
     return this;
   }
 
    /**
-   * Subnet ipv4 CIDR
-   * @return ipv4Block
+   * Get id
+   * @return id
   **/
   @javax.annotation.Nullable
-  @JsonProperty(JSON_PROPERTY_IPV4_BLOCK)
+  @JsonProperty(JSON_PROPERTY_ID)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
 
-  public String getIpv4Block() {
-    return ipv4Block;
+  public UUID getId() {
+    return id;
   }
 
 
-  @JsonProperty(JSON_PROPERTY_IPV4_BLOCK)
+  @JsonProperty(JSON_PROPERTY_ID)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-  public void setIpv4Block(String ipv4Block) {
-    this.ipv4Block = ipv4Block;
+  public void setId(UUID id) {
+    this.id = id;
   }
 
 
-  public ListSubnetEntry labels(Map<String, String> labels) {
-    this.labels = labels;
-    return this;
-  }
-
-  public ListSubnetEntry putLabelsItem(String key, String labelsItem) {
-    if (this.labels == null) {
-      this.labels = new HashMap<>();
-    }
-    this.labels.put(key, labelsItem);
+  public ListSubnetEntry createdAt(OffsetDateTime createdAt) {
+    this.createdAt = createdAt;
     return this;
   }
 
    /**
-   * Get labels
-   * @return labels
+   * Get createdAt
+   * @return createdAt
   **/
   @javax.annotation.Nullable
-  @JsonProperty(JSON_PROPERTY_LABELS)
+  @JsonProperty(JSON_PROPERTY_CREATED_AT)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
 
-  public Map<String, String> getLabels() {
-    return labels;
+  public OffsetDateTime getCreatedAt() {
+    return createdAt;
   }
 
 
-  @JsonProperty(JSON_PROPERTY_LABELS)
+  @JsonProperty(JSON_PROPERTY_CREATED_AT)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-  public void setLabels(Map<String, String> labels) {
-    this.labels = labels;
+  public void setCreatedAt(OffsetDateTime createdAt) {
+    this.createdAt = createdAt;
   }
 
 
@@ -362,33 +393,35 @@ public class ListSubnetEntry {
       return false;
     }
     ListSubnetEntry listSubnetEntry = (ListSubnetEntry) o;
-    return Objects.equals(this.id, listSubnetEntry.id) &&
+    return Objects.equals(this.description, listSubnetEntry.description) &&
+        Objects.equals(this.labels, listSubnetEntry.labels) &&
+        Objects.equals(this.ipv6Block, listSubnetEntry.ipv6Block) &&
         Objects.equals(this.name, listSubnetEntry.name) &&
-        Objects.equals(this.description, listSubnetEntry.description) &&
-        Objects.equals(this.createdAt, listSubnetEntry.createdAt) &&
+        Objects.equals(this.ipv4Block, listSubnetEntry.ipv4Block) &&
         Objects.equals(this.addressfamily, listSubnetEntry.addressfamily) &&
         Objects.equals(this.addressSpace, listSubnetEntry.addressSpace) &&
-        Objects.equals(this.ipv4Block, listSubnetEntry.ipv4Block) &&
-        Objects.equals(this.labels, listSubnetEntry.labels);
+        Objects.equals(this.id, listSubnetEntry.id) &&
+        Objects.equals(this.createdAt, listSubnetEntry.createdAt);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(id, name, description, createdAt, addressfamily, addressSpace, ipv4Block, labels);
+    return Objects.hash(description, labels, ipv6Block, name, ipv4Block, addressfamily, addressSpace, id, createdAt);
   }
 
   @Override
   public String toString() {
     StringBuilder sb = new StringBuilder();
     sb.append("class ListSubnetEntry {\n");
-    sb.append("    id: ").append(toIndentedString(id)).append("\n");
-    sb.append("    name: ").append(toIndentedString(name)).append("\n");
     sb.append("    description: ").append(toIndentedString(description)).append("\n");
-    sb.append("    createdAt: ").append(toIndentedString(createdAt)).append("\n");
+    sb.append("    labels: ").append(toIndentedString(labels)).append("\n");
+    sb.append("    ipv6Block: ").append(toIndentedString(ipv6Block)).append("\n");
+    sb.append("    name: ").append(toIndentedString(name)).append("\n");
+    sb.append("    ipv4Block: ").append(toIndentedString(ipv4Block)).append("\n");
     sb.append("    addressfamily: ").append(toIndentedString(addressfamily)).append("\n");
     sb.append("    addressSpace: ").append(toIndentedString(addressSpace)).append("\n");
-    sb.append("    ipv4Block: ").append(toIndentedString(ipv4Block)).append("\n");
-    sb.append("    labels: ").append(toIndentedString(labels)).append("\n");
+    sb.append("    id: ").append(toIndentedString(id)).append("\n");
+    sb.append("    createdAt: ").append(toIndentedString(createdAt)).append("\n");
     sb.append("}");
     return sb.toString();
   }
@@ -436,9 +469,23 @@ public class ListSubnetEntry {
 
     StringJoiner joiner = new StringJoiner("&");
 
-    // add `id` to the URL query string
-    if (getId() != null) {
-      joiner.add(String.format("%sid%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getId()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
+    // add `description` to the URL query string
+    if (getDescription() != null) {
+      joiner.add(String.format("%sdescription%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getDescription()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
+    }
+
+    // add `labels` to the URL query string
+    if (getLabels() != null) {
+      for (String _key : getLabels().keySet()) {
+        joiner.add(String.format("%slabels%s%s=%s", prefix, suffix,
+            "".equals(suffix) ? "" : String.format("%s%d%s", containerPrefix, _key, containerSuffix),
+            getLabels().get(_key), URLEncoder.encode(String.valueOf(getLabels().get(_key)), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
+      }
+    }
+
+    // add `ipv6-block` to the URL query string
+    if (getIpv6Block() != null) {
+      joiner.add(String.format("%sipv6-block%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getIpv6Block()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
     }
 
     // add `name` to the URL query string
@@ -446,14 +493,9 @@ public class ListSubnetEntry {
       joiner.add(String.format("%sname%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getName()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
     }
 
-    // add `description` to the URL query string
-    if (getDescription() != null) {
-      joiner.add(String.format("%sdescription%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getDescription()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
-    }
-
-    // add `created-at` to the URL query string
-    if (getCreatedAt() != null) {
-      joiner.add(String.format("%screated-at%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getCreatedAt()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
+    // add `ipv4-block` to the URL query string
+    if (getIpv4Block() != null) {
+      joiner.add(String.format("%sipv4-block%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getIpv4Block()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
     }
 
     // add `addressfamily` to the URL query string
@@ -466,18 +508,14 @@ public class ListSubnetEntry {
       joiner.add(String.format("%saddress-space%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getAddressSpace()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
     }
 
-    // add `ipv4-block` to the URL query string
-    if (getIpv4Block() != null) {
-      joiner.add(String.format("%sipv4-block%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getIpv4Block()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
+    // add `id` to the URL query string
+    if (getId() != null) {
+      joiner.add(String.format("%sid%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getId()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
     }
 
-    // add `labels` to the URL query string
-    if (getLabels() != null) {
-      for (String _key : getLabels().keySet()) {
-        joiner.add(String.format("%slabels%s%s=%s", prefix, suffix,
-            "".equals(suffix) ? "" : String.format("%s%d%s", containerPrefix, _key, containerSuffix),
-            getLabels().get(_key), URLEncoder.encode(String.valueOf(getLabels().get(_key)), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
-      }
+    // add `created-at` to the URL query string
+    if (getCreatedAt() != null) {
+      joiner.add(String.format("%screated-at%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getCreatedAt()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
     }
 
     return joiner.toString();

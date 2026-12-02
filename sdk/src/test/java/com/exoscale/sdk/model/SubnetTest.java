@@ -61,6 +61,14 @@ public class SubnetTest {
     }
 
     /**
+     * Test the property 'ipv6Block'
+     */
+    @Test
+    public void ipv6BlockTest() {
+        // TODO: test ipv6Block
+    }
+
+    /**
      * Test the property 'name'
      */
     @Test

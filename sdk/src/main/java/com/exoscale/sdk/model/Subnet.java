@@ -41,6 +41,7 @@ import com.fasterxml.jackson.annotation.JsonPropertyOrder;
 @JsonPropertyOrder({
   Subnet.JSON_PROPERTY_DESCRIPTION,
   Subnet.JSON_PROPERTY_LABELS,
+  Subnet.JSON_PROPERTY_IPV6_BLOCK,
   Subnet.JSON_PROPERTY_NAME,
   Subnet.JSON_PROPERTY_IPV4_BLOCK,
   Subnet.JSON_PROPERTY_ADDRESSFAMILY,
@@ -57,6 +58,9 @@ public class Subnet {
   public static final String JSON_PROPERTY_LABELS = "labels";
   private Map<String, String> labels = new HashMap<>();
 
+  public static final String JSON_PROPERTY_IPV6_BLOCK = "ipv6-block";
+  private String ipv6Block;
+
   public static final String JSON_PROPERTY_NAME = "name";
   private String name;
 
@@ -64,12 +68,14 @@ public class Subnet {
   private String ipv4Block;
 
   /**
-   * Whether the subnet support IPv4 and/or IPv6
+   * Whether the subnet supports IPv4 and/or IPv6. &#x60;inet6&#x60; and &#x60;dual&#x60; are in private beta
    */
   public enum AddressfamilyEnum {
     INET4("inet4"),
     
-    DUAL("dual");
+    DUAL("dual"),
+    
+    INET6("inet6");
 
     private String value;
 
@@ -207,6 +213,31 @@ public class Subnet {
   }
 
 
+  public Subnet ipv6Block(String ipv6Block) {
+    this.ipv6Block = ipv6Block;
+    return this;
+  }
+
+   /**
+   * [BETA] Subnet ipv6 CIDR, empty string if the subnet has no IPv6 block
+   * @return ipv6Block
+  **/
+  @javax.annotation.Nullable
+  @JsonProperty(JSON_PROPERTY_IPV6_BLOCK)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public String getIpv6Block() {
+    return ipv6Block;
+  }
+
+
+  @JsonProperty(JSON_PROPERTY_IPV6_BLOCK)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+  public void setIpv6Block(String ipv6Block) {
+    this.ipv6Block = ipv6Block;
+  }
+
+
   public Subnet name(String name) {
     this.name = name;
     return this;
@@ -238,7 +269,7 @@ public class Subnet {
   }
 
    /**
-   * Subnet ipv4 CIDR
+   * Subnet ipv4 CIDR, empty string if the subnet has no IPv4 block
    * @return ipv4Block
   **/
   @javax.annotation.Nullable
@@ -263,7 +294,7 @@ public class Subnet {
   }
 
    /**
-   * Whether the subnet support IPv4 and/or IPv6
+   * Whether the subnet supports IPv4 and/or IPv6. &#x60;inet6&#x60; and &#x60;dual&#x60; are in private beta
    * @return addressfamily
   **/
   @javax.annotation.Nullable
@@ -404,6 +435,7 @@ public class Subnet {
     Subnet subnet = (Subnet) o;
     return Objects.equals(this.description, subnet.description) &&
         Objects.equals(this.labels, subnet.labels) &&
+        Objects.equals(this.ipv6Block, subnet.ipv6Block) &&
         Objects.equals(this.name, subnet.name) &&
         Objects.equals(this.ipv4Block, subnet.ipv4Block) &&
         Objects.equals(this.addressfamily, subnet.addressfamily) &&
@@ -415,7 +447,7 @@ public class Subnet {
 
   @Override
   public int hashCode() {
-    return Objects.hash(description, labels, name, ipv4Block, addressfamily, addressSpace, instances, id, createdAt);
+    return Objects.hash(description, labels, ipv6Block, name, ipv4Block, addressfamily, addressSpace, instances, id, createdAt);
   }
 
   @Override
@@ -424,6 +456,7 @@ public class Subnet {
     sb.append("class Subnet {\n");
     sb.append("    description: ").append(toIndentedString(description)).append("\n");
     sb.append("    labels: ").append(toIndentedString(labels)).append("\n");
+    sb.append("    ipv6Block: ").append(toIndentedString(ipv6Block)).append("\n");
     sb.append("    name: ").append(toIndentedString(name)).append("\n");
     sb.append("    ipv4Block: ").append(toIndentedString(ipv4Block)).append("\n");
     sb.append("    addressfamily: ").append(toIndentedString(addressfamily)).append("\n");
@@ -490,6 +523,11 @@ public class Subnet {
             "".equals(suffix) ? "" : String.format("%s%d%s", containerPrefix, _key, containerSuffix),
             getLabels().get(_key), URLEncoder.encode(String.valueOf(getLabels().get(_key)), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
       }
+    }
+
+    // add `ipv6-block` to the URL query string
+    if (getIpv6Block() != null) {
+      joiner.add(String.format("%sipv6-block%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getIpv6Block()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
     }
 
     // add `name` to the URL query string

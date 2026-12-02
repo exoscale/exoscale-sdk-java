@@ -35,7 +35,8 @@ import com.fasterxml.jackson.annotation.JsonPropertyOrder;
 @JsonPropertyOrder({
   SubnetInstancesInner.JSON_PROPERTY_ID,
   SubnetInstancesInner.JSON_PROPERTY_NAME,
-  SubnetInstancesInner.JSON_PROPERTY_IPV4
+  SubnetInstancesInner.JSON_PROPERTY_IPV4,
+  SubnetInstancesInner.JSON_PROPERTY_IPV6
 })
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.4.0")
 public class SubnetInstancesInner {
@@ -47,6 +48,9 @@ public class SubnetInstancesInner {
 
   public static final String JSON_PROPERTY_IPV4 = "ipv4";
   private String ipv4;
+
+  public static final String JSON_PROPERTY_IPV6 = "ipv6";
+  private String ipv6;
 
   public SubnetInstancesInner() { 
   }
@@ -107,7 +111,7 @@ public class SubnetInstancesInner {
   }
 
    /**
-   * The ipv4 associated with the instance in this subnet
+   * The ipv4 associated with the instance in this subnet, empty string if the subnet has no IPv4 block
    * @return ipv4
   **/
   @javax.annotation.Nullable
@@ -126,6 +130,31 @@ public class SubnetInstancesInner {
   }
 
 
+  public SubnetInstancesInner ipv6(String ipv6) {
+    this.ipv6 = ipv6;
+    return this;
+  }
+
+   /**
+   * [BETA] The ipv6 associated with the instance in this subnet, empty string if the subnet has no IPv6 block
+   * @return ipv6
+  **/
+  @javax.annotation.Nullable
+  @JsonProperty(JSON_PROPERTY_IPV6)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public String getIpv6() {
+    return ipv6;
+  }
+
+
+  @JsonProperty(JSON_PROPERTY_IPV6)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+  public void setIpv6(String ipv6) {
+    this.ipv6 = ipv6;
+  }
+
+
   /**
    * Return true if this subnet_instances_inner object is equal to o.
    */
@@ -140,12 +169,13 @@ public class SubnetInstancesInner {
     SubnetInstancesInner subnetInstancesInner = (SubnetInstancesInner) o;
     return Objects.equals(this.id, subnetInstancesInner.id) &&
         Objects.equals(this.name, subnetInstancesInner.name) &&
-        Objects.equals(this.ipv4, subnetInstancesInner.ipv4);
+        Objects.equals(this.ipv4, subnetInstancesInner.ipv4) &&
+        Objects.equals(this.ipv6, subnetInstancesInner.ipv6);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(id, name, ipv4);
+    return Objects.hash(id, name, ipv4, ipv6);
   }
 
   @Override
@@ -155,6 +185,7 @@ public class SubnetInstancesInner {
     sb.append("    id: ").append(toIndentedString(id)).append("\n");
     sb.append("    name: ").append(toIndentedString(name)).append("\n");
     sb.append("    ipv4: ").append(toIndentedString(ipv4)).append("\n");
+    sb.append("    ipv6: ").append(toIndentedString(ipv6)).append("\n");
     sb.append("}");
     return sb.toString();
   }
@@ -215,6 +246,11 @@ public class SubnetInstancesInner {
     // add `ipv4` to the URL query string
     if (getIpv4() != null) {
       joiner.add(String.format("%sipv4%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getIpv4()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
+    }
+
+    // add `ipv6` to the URL query string
+    if (getIpv6() != null) {
+      joiner.add(String.format("%sipv6%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getIpv6()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
     }
 
     return joiner.toString();

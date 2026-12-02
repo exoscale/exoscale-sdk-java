@@ -87,4 +87,12 @@ public class CreateSubnetRequestTest {
         // TODO: test ipv4Block
     }
 
+    /**
+     * Test the property 'ipv6Block'
+     */
+    @Test
+    public void ipv6BlockTest() {
+        // TODO: test ipv6Block
+    }
+
 }

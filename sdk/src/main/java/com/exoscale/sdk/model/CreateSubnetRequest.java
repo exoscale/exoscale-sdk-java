@@ -39,7 +39,8 @@ import com.fasterxml.jackson.annotation.JsonPropertyOrder;
   CreateSubnetRequest.JSON_PROPERTY_LABELS,
   CreateSubnetRequest.JSON_PROPERTY_ADDRESSFAMILY,
   CreateSubnetRequest.JSON_PROPERTY_ADDRESS_SPACE,
-  CreateSubnetRequest.JSON_PROPERTY_IPV4_BLOCK
+  CreateSubnetRequest.JSON_PROPERTY_IPV4_BLOCK,
+  CreateSubnetRequest.JSON_PROPERTY_IPV6_BLOCK
 })
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.4.0")
 public class CreateSubnetRequest {
@@ -53,9 +54,13 @@ public class CreateSubnetRequest {
   private Map<String, String> labels = new HashMap<>();
 
   /**
-   * Whether the subnet supports IPv4 and/or IPv6
+   * Whether the subnet supports IPv4 and/or IPv6. Only &#x60;inet4&#x60; is generally available; &#x60;inet6&#x60; and &#x60;dual&#x60; are in private beta
    */
   public enum AddressfamilyEnum {
+    INET6("inet6"),
+    
+    DUAL("dual"),
+    
     INET4("inet4");
 
     private String value;
@@ -126,6 +131,9 @@ public class CreateSubnetRequest {
 
   public static final String JSON_PROPERTY_IPV4_BLOCK = "ipv4-block";
   private String ipv4Block;
+
+  public static final String JSON_PROPERTY_IPV6_BLOCK = "ipv6-block";
+  private String ipv6Block;
 
   public CreateSubnetRequest() { 
   }
@@ -219,7 +227,7 @@ public class CreateSubnetRequest {
   }
 
    /**
-   * Whether the subnet supports IPv4 and/or IPv6
+   * Whether the subnet supports IPv4 and/or IPv6. Only &#x60;inet4&#x60; is generally available; &#x60;inet6&#x60; and &#x60;dual&#x60; are in private beta
    * @return addressfamily
   **/
   @javax.annotation.Nonnull
@@ -269,7 +277,7 @@ public class CreateSubnetRequest {
   }
 
    /**
-   * Subnet ipv4 CIDR. Must not overlap with other CIDRs of this VPC
+   * Subnet ipv4 CIDR. Required for inet4 and dual subnets. Must be in a private range (RFC 1918) and must not overlap with other CIDRs of this VPC
    * @return ipv4Block
   **/
   @javax.annotation.Nullable
@@ -285,6 +293,31 @@ public class CreateSubnetRequest {
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
   public void setIpv4Block(String ipv4Block) {
     this.ipv4Block = ipv4Block;
+  }
+
+
+  public CreateSubnetRequest ipv6Block(String ipv6Block) {
+    this.ipv6Block = ipv6Block;
+    return this;
+  }
+
+   /**
+   * [BETA] Subnet ipv6 CIDR. Required for inet6 and dual subnets. Must be within fd00::/8 (RFC 4193), with a prefix length of at most 64, and must not overlap with other CIDRs of this VPC
+   * @return ipv6Block
+  **/
+  @javax.annotation.Nullable
+  @JsonProperty(JSON_PROPERTY_IPV6_BLOCK)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public String getIpv6Block() {
+    return ipv6Block;
+  }
+
+
+  @JsonProperty(JSON_PROPERTY_IPV6_BLOCK)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+  public void setIpv6Block(String ipv6Block) {
+    this.ipv6Block = ipv6Block;
   }
 
 
@@ -305,12 +338,13 @@ public class CreateSubnetRequest {
         Objects.equals(this.labels, createSubnetRequest.labels) &&
         Objects.equals(this.addressfamily, createSubnetRequest.addressfamily) &&
         Objects.equals(this.addressSpace, createSubnetRequest.addressSpace) &&
-        Objects.equals(this.ipv4Block, createSubnetRequest.ipv4Block);
+        Objects.equals(this.ipv4Block, createSubnetRequest.ipv4Block) &&
+        Objects.equals(this.ipv6Block, createSubnetRequest.ipv6Block);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(name, description, labels, addressfamily, addressSpace, ipv4Block);
+    return Objects.hash(name, description, labels, addressfamily, addressSpace, ipv4Block, ipv6Block);
   }
 
   @Override
@@ -323,6 +357,7 @@ public class CreateSubnetRequest {
     sb.append("    addressfamily: ").append(toIndentedString(addressfamily)).append("\n");
     sb.append("    addressSpace: ").append(toIndentedString(addressSpace)).append("\n");
     sb.append("    ipv4Block: ").append(toIndentedString(ipv4Block)).append("\n");
+    sb.append("    ipv6Block: ").append(toIndentedString(ipv6Block)).append("\n");
     sb.append("}");
     return sb.toString();
   }
@@ -402,6 +437,11 @@ public class CreateSubnetRequest {
     // add `ipv4-block` to the URL query string
     if (getIpv4Block() != null) {
       joiner.add(String.format("%sipv4-block%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getIpv4Block()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
+    }
+
+    // add `ipv6-block` to the URL query string
+    if (getIpv6Block() != null) {
+      joiner.add(String.format("%sipv6-block%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getIpv6Block()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
     }
 
     return joiner.toString();

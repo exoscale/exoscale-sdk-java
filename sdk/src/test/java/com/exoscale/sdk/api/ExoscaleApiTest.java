@@ -1467,7 +1467,7 @@ public class ExoscaleApiTest {
     /**
      * Create a Subnet
      *
-     * 
+     * Create a Subnet in a VPC. Only the &#x60;inet4&#x60; address family is generally available. The &#x60;inet6&#x60; and &#x60;dual&#x60; address families (and the &#x60;ipv6-block&#x60; field) are in private beta.
      *
      * @throws ApiException
      *          if the Api call fails
