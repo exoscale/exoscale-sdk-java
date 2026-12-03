@@ -454,10 +454,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -540,10 +536,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -636,10 +628,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -733,10 +721,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -830,10 +814,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -927,10 +907,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -1024,10 +1000,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -1121,10 +1093,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -1218,10 +1186,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -1315,10 +1279,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -1419,10 +1379,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -1505,10 +1461,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -1590,10 +1542,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -1686,10 +1634,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -1776,10 +1720,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -1866,10 +1806,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -1956,10 +1892,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -2053,10 +1985,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -2143,10 +2071,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -2240,10 +2164,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -2337,10 +2257,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -2434,10 +2350,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -2531,10 +2443,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -2628,10 +2536,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -2725,10 +2629,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -2815,10 +2715,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -2912,10 +2808,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -3009,10 +2901,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -3106,10 +2994,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -3203,10 +3087,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -3300,10 +3180,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -3397,10 +3273,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -3494,10 +3366,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -3591,10 +3459,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -3688,10 +3552,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -3785,10 +3645,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -3882,10 +3738,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -3979,10 +3831,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -4076,10 +3924,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -4173,10 +4017,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -4270,10 +4110,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -4367,10 +4203,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -4464,10 +4296,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -4561,10 +4389,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -4658,10 +4482,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -4755,10 +4575,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -4852,10 +4668,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -4942,10 +4754,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -5032,10 +4840,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -5129,10 +4933,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -5219,10 +5019,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -5309,10 +5105,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -5399,10 +5191,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -5489,10 +5277,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -5579,10 +5363,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -5669,10 +5449,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -5759,10 +5535,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -5849,10 +5621,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -5939,10 +5707,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -6043,10 +5807,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -6133,10 +5893,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -6223,10 +5979,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -6320,10 +6072,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -6406,10 +6154,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -6502,10 +6246,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -6592,10 +6332,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -6682,10 +6418,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -6779,10 +6511,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -6865,10 +6593,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -6950,10 +6674,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -7035,10 +6755,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -7120,10 +6836,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -7212,10 +6924,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -7304,10 +7012,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -7389,10 +7093,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -7474,10 +7174,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -7559,10 +7255,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -7644,10 +7336,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -7729,10 +7417,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -7814,10 +7498,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -7906,10 +7586,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -7998,10 +7674,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -8090,10 +7762,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -8182,10 +7850,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -8274,10 +7938,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -8366,10 +8026,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -8458,10 +8114,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -8550,10 +8202,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -8642,10 +8290,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -8727,10 +8371,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -8812,10 +8452,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -8897,10 +8533,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -8982,10 +8614,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -9067,10 +8695,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -9152,10 +8776,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -9237,10 +8857,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -9322,10 +8938,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -9407,10 +9019,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -9499,10 +9107,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -9584,10 +9188,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -9669,10 +9269,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -9761,10 +9357,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -9846,10 +9438,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -9931,10 +9519,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -10016,10 +9600,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -10101,10 +9681,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -10186,10 +9762,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -10271,10 +9843,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -10363,10 +9931,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -10448,10 +10012,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -10533,10 +10093,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -10618,10 +10174,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -10703,10 +10255,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -10805,10 +10353,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -10897,10 +10441,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -10982,10 +10522,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -11067,10 +10603,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -11159,10 +10691,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -11244,10 +10772,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -11329,10 +10853,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -11424,10 +10944,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -11509,10 +11025,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -11594,10 +11106,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -11682,10 +11190,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -11767,10 +11271,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -11863,10 +11363,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -11960,10 +11456,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -12057,10 +11549,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -12154,10 +11642,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -12258,10 +11742,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -12344,10 +11824,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -12429,10 +11905,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -12514,10 +11986,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -12599,10 +12067,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -12684,10 +12148,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -12780,10 +12240,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -12866,10 +12322,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -12962,10 +12414,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -13059,10 +12507,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -13163,10 +12607,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -13249,10 +12689,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -13345,10 +12781,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -13442,10 +12874,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -13528,10 +12956,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -13613,10 +13037,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -13705,10 +13125,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -13790,10 +13206,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -13875,10 +13287,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -13960,10 +13368,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -14045,10 +13449,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -14130,10 +13530,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -14215,10 +13611,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -14293,10 +13685,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -14378,10 +13766,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -14463,10 +13847,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -14548,10 +13928,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -14633,10 +14009,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -14718,10 +14090,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -14803,10 +14171,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -14888,10 +14252,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -14973,10 +14333,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -15058,10 +14414,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -15143,10 +14495,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -15228,10 +14576,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -15313,10 +14657,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -15398,10 +14738,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -15483,10 +14819,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -15568,10 +14900,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -15664,10 +14992,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -15761,10 +15085,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -15847,10 +15167,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -15932,10 +15248,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -16017,10 +15329,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -16102,10 +15410,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -16187,10 +15491,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -16272,10 +15572,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -16350,10 +15646,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -16428,10 +15720,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -16506,10 +15794,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -16584,10 +15868,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -16662,10 +15942,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -16740,10 +16016,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -16818,10 +16090,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -16896,10 +16164,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -16988,10 +16252,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -17073,10 +16333,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -17158,10 +16414,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -17247,10 +16499,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -17349,10 +16597,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -17441,10 +16685,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -17526,10 +16766,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -17611,10 +16847,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -17699,10 +16931,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -17784,10 +17012,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -17862,10 +17086,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -17947,10 +17167,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -18036,10 +17252,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -18119,10 +17331,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -18216,10 +17424,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -18316,10 +17520,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -18401,10 +17601,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -18486,10 +17682,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -18571,10 +17763,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -18656,10 +17844,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -18734,10 +17918,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -18819,10 +17999,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -18911,10 +18087,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -18996,10 +18168,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -19081,10 +18249,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -19159,10 +18323,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -19244,10 +18404,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -19329,10 +18485,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -19414,10 +18566,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -19499,10 +18647,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -19584,10 +18728,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -19669,10 +18809,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -19754,10 +18890,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -19846,10 +18978,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -19931,10 +19059,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -20023,10 +19147,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -20108,10 +19228,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -20195,10 +19311,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -20295,10 +19407,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -20387,10 +19495,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -20472,10 +19576,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -20552,10 +19652,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -20645,10 +19741,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -20730,10 +19822,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -20808,10 +19896,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -20886,10 +19970,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -20964,10 +20044,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -21042,10 +20118,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -21120,10 +20192,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -21200,10 +20268,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -21300,10 +20364,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -21385,10 +20445,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -21463,10 +20519,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -21541,10 +20593,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -21626,10 +20674,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -21725,10 +20769,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -21803,10 +20843,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -21881,10 +20917,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -21959,10 +20991,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -22044,10 +21072,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -22122,10 +21146,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -22200,10 +21220,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -22285,10 +21301,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -22363,10 +21375,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -22441,10 +21449,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -22523,10 +21527,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -22618,10 +21618,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -22696,10 +21692,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -22774,10 +21766,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -22817,9 +21805,29 @@ public class ExoscaleApi {
   private ApiResponse<ListInstanceTypes200Response> listInstanceTypesWithHttpInfo() throws ApiException {
     HttpRequest.Builder localVarRequestBuilder = listInstanceTypesRequestBuilder();
     try {
+      // This operation is also available without credentials (it is marked with an
+      // empty security requirement in the OpenAPI spec). When the API rejects the
+      // credentials (HTTP 401 or 403), retry the request once without the
+      // Authorization header.
+      HttpRequest request = localVarRequestBuilder.build();
       HttpResponse<InputStream> localVarResponse = memberVarHttpClient.send(
-          localVarRequestBuilder.build(),
+          request,
           HttpResponse.BodyHandlers.ofInputStream());
+      if (localVarResponse.statusCode() == 401 || localVarResponse.statusCode() == 403) {
+        localVarResponse.body().close();
+        HttpRequest.Builder unsignedRequestBuilder = HttpRequest.newBuilder()
+            .uri(request.uri())
+            .method(request.method(), request.bodyPublisher().orElseGet(HttpRequest.BodyPublishers::noBody));
+        request.headers().map().forEach((name, values) -> {
+          if (!"Authorization".equalsIgnoreCase(name)) {
+            values.forEach(value -> unsignedRequestBuilder.header(name, value));
+          }
+        });
+        request.timeout().ifPresent(unsignedRequestBuilder::timeout);
+        localVarResponse = memberVarHttpClient.send(
+            unsignedRequestBuilder.build(),
+            HttpResponse.BodyHandlers.ofInputStream());
+      }
       if (memberVarResponseInterceptor != null) {
         memberVarResponseInterceptor.accept(localVarResponse);
       }
@@ -22852,10 +21860,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -22938,10 +21942,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -23037,10 +22037,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -23122,10 +22118,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -23200,10 +22192,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -23278,10 +22266,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -23358,10 +22342,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -23451,10 +22431,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -23529,10 +22505,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -23621,10 +22593,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -23701,10 +22669,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -23801,10 +22765,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -23881,10 +22841,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -23974,10 +22930,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -24061,10 +23013,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -24154,10 +23102,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -24232,10 +23176,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -24310,10 +23250,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -24395,10 +23331,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -24442,9 +23374,29 @@ public class ExoscaleApi {
   private ApiResponse<ListTemplates200Response> listTemplatesWithHttpInfo(String visibility, String family) throws ApiException {
     HttpRequest.Builder localVarRequestBuilder = listTemplatesRequestBuilder(visibility, family);
     try {
+      // This operation is also available without credentials (it is marked with an
+      // empty security requirement in the OpenAPI spec). When the API rejects the
+      // credentials (HTTP 401 or 403), retry the request once without the
+      // Authorization header.
+      HttpRequest request = localVarRequestBuilder.build();
       HttpResponse<InputStream> localVarResponse = memberVarHttpClient.send(
-          localVarRequestBuilder.build(),
+          request,
           HttpResponse.BodyHandlers.ofInputStream());
+      if (localVarResponse.statusCode() == 401 || localVarResponse.statusCode() == 403) {
+        localVarResponse.body().close();
+        HttpRequest.Builder unsignedRequestBuilder = HttpRequest.newBuilder()
+            .uri(request.uri())
+            .method(request.method(), request.bodyPublisher().orElseGet(HttpRequest.BodyPublishers::noBody));
+        request.headers().map().forEach((name, values) -> {
+          if (!"Authorization".equalsIgnoreCase(name)) {
+            values.forEach(value -> unsignedRequestBuilder.header(name, value));
+          }
+        });
+        request.timeout().ifPresent(unsignedRequestBuilder::timeout);
+        localVarResponse = memberVarHttpClient.send(
+            unsignedRequestBuilder.build(),
+            HttpResponse.BodyHandlers.ofInputStream());
+      }
       if (memberVarResponseInterceptor != null) {
         memberVarResponseInterceptor.accept(localVarResponse);
       }
@@ -24477,10 +23429,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -24572,10 +23520,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -24657,10 +23601,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -24735,10 +23675,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -24778,9 +23714,29 @@ public class ExoscaleApi {
   private ApiResponse<ListZones200Response> listZonesWithHttpInfo() throws ApiException {
     HttpRequest.Builder localVarRequestBuilder = listZonesRequestBuilder();
     try {
+      // This operation is also available without credentials (it is marked with an
+      // empty security requirement in the OpenAPI spec). When the API rejects the
+      // credentials (HTTP 401 or 403), retry the request once without the
+      // Authorization header.
+      HttpRequest request = localVarRequestBuilder.build();
       HttpResponse<InputStream> localVarResponse = memberVarHttpClient.send(
-          localVarRequestBuilder.build(),
+          request,
           HttpResponse.BodyHandlers.ofInputStream());
+      if (localVarResponse.statusCode() == 401 || localVarResponse.statusCode() == 403) {
+        localVarResponse.body().close();
+        HttpRequest.Builder unsignedRequestBuilder = HttpRequest.newBuilder()
+            .uri(request.uri())
+            .method(request.method(), request.bodyPublisher().orElseGet(HttpRequest.BodyPublishers::noBody));
+        request.headers().map().forEach((name, values) -> {
+          if (!"Authorization".equalsIgnoreCase(name)) {
+            values.forEach(value -> unsignedRequestBuilder.header(name, value));
+          }
+        });
+        request.timeout().ifPresent(unsignedRequestBuilder::timeout);
+        localVarResponse = memberVarHttpClient.send(
+            unsignedRequestBuilder.build(),
+            HttpResponse.BodyHandlers.ofInputStream());
+      }
       if (memberVarResponseInterceptor != null) {
         memberVarResponseInterceptor.accept(localVarResponse);
       }
@@ -24813,10 +23769,12 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
+      try{
+      authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
+      } catch (Exception e) {
+      throw new ApiException(500, "Failed to generate signature: " + e.getMessage());
+      }
+      localVarRequestBuilder.header("Authorization", authorizationValue);
     localVarRequestBuilder.uri(URI.create(memberVarBaseUri + localVarPath));
 
     localVarRequestBuilder.header("Accept", "application/json");
@@ -24903,10 +23861,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -25000,10 +23954,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -25086,10 +24036,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -25175,10 +24121,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -25265,10 +24207,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -25362,10 +24300,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -25448,10 +24382,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -25544,10 +24474,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -25648,10 +24574,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -25752,10 +24674,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -25856,10 +24774,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -25960,10 +24874,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -26064,10 +24974,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -26168,10 +25074,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -26272,10 +25174,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -26365,10 +25263,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -26443,10 +25337,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -26539,10 +25429,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -26632,10 +25518,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -26717,10 +25599,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -26809,10 +25687,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -26901,10 +25775,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -27000,10 +25870,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -27092,10 +25958,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("DELETE", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -27188,10 +26050,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -27285,10 +26143,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -27378,10 +26232,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -27470,10 +26320,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -27555,10 +26401,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -27647,10 +26489,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -27739,10 +26577,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -27831,10 +26665,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -27923,10 +26753,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -28015,10 +26841,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -28107,10 +26929,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -28192,10 +27010,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("GET", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -28288,10 +27102,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -28374,10 +27184,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -28459,10 +27265,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -28544,10 +27346,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -28629,10 +27427,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -28714,10 +27508,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -28799,10 +27589,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -28895,10 +27681,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -28992,10 +27774,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -29089,10 +27867,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -29193,10 +27967,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -29290,10 +28060,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -29387,10 +28153,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -29473,10 +28235,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -29558,10 +28316,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -29643,10 +28397,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -29728,10 +28478,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -29813,10 +28559,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -29898,10 +28640,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -29983,10 +28721,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -30068,10 +28802,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -30164,10 +28894,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -30250,10 +28976,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -30335,10 +29057,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -30420,10 +29138,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -30505,10 +29219,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -30601,10 +29311,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -30698,10 +29404,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -30795,10 +29497,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -30892,10 +29590,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -30989,10 +29683,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -31086,10 +29776,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -31183,10 +29869,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -31280,10 +29962,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -31377,10 +30055,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -31474,10 +30148,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -31571,10 +30241,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -31675,10 +30341,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -31779,10 +30441,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -31876,10 +30534,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -31973,10 +30627,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -32070,10 +30720,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -32167,10 +30813,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -32264,10 +30906,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -32361,10 +30999,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -32458,10 +31092,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -32555,10 +31185,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -32659,10 +31285,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -32756,10 +31378,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PATCH", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -32860,10 +31478,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -32957,10 +31571,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -33047,10 +31657,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -33144,10 +31750,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -33241,10 +31843,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -33338,10 +31936,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -33435,10 +32029,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -33532,10 +32122,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -33629,10 +32215,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -33726,10 +32308,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -33830,10 +32408,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -33927,10 +32501,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -34024,10 +32594,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -34121,10 +32687,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -34218,10 +32780,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -34315,10 +32873,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -34412,10 +32966,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -34516,10 +33066,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -34620,10 +33166,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -34717,10 +33259,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -34814,10 +33352,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -34911,10 +33445,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -35008,10 +33538,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -35094,10 +33620,6 @@ public class ExoscaleApi {
       String requestBody = null;
       String authorizationValue;
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("PUT", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
@@ -35190,10 +33712,6 @@ public class ExoscaleApi {
           throw new ApiException(500, "Failed to serialize request body: " + e.getMessage());
           }
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
       try{
       authorizationValue = credentials.generateSignature("POST", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
