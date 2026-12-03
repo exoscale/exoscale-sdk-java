@@ -29,12 +29,13 @@ jobs:
           with open('api/openapi.yaml') as f:
               spec = json.load(f)
 
-          # list-zones returns public data but the server enforces IAM role policies
-          # on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-          # Mark it with x-skip-auth so the generator omits the Authorization header.
+          # Operations marked with an empty security requirement are also
+          # available without credentials. Mark them with x-skip-auth so the
+          # generated code retries them without the Authorization header when
+          # the API rejects the credentials (HTTP 401 or 403).
           for path_item in spec.get('paths', {}).values():
               for op in path_item.values():
-                  if isinstance(op, dict) and op.get('operationId') == 'list-zones':
+                  if isinstance(op, dict) and op.get('security') == []:
                       op['x-skip-auth'] = True
 
           with open('api/openapi.yaml', 'w') as f:
