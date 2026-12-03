@@ -37,6 +37,7 @@ import com.fasterxml.jackson.annotation.JsonPropertyOrder;
   JsonSchemaKafkaRest.JSON_PROPERTY_NAME_STRATEGY,
   JsonSchemaKafkaRest.JSON_PROPERTY_CONSUMER_ENABLE_AUTO_COMMIT,
   JsonSchemaKafkaRest.JSON_PROPERTY_PRODUCER_ACKS,
+  JsonSchemaKafkaRest.JSON_PROPERTY_CONSUMER_IDLE_DISCONNECT_TIMEOUT,
   JsonSchemaKafkaRest.JSON_PROPERTY_CONSUMER_REQUEST_MAX_BYTES,
   JsonSchemaKafkaRest.JSON_PROPERTY_PRODUCER_MAX_REQUEST_SIZE,
   JsonSchemaKafkaRest.JSON_PROPERTY_SIMPLECONSUMER_POOL_SIZE_MAX,
@@ -176,6 +177,9 @@ public class JsonSchemaKafkaRest {
 
   public static final String JSON_PROPERTY_PRODUCER_ACKS = "producer_acks";
   private ProducerAcksEnum producerAcks = ProducerAcksEnum._12;
+
+  public static final String JSON_PROPERTY_CONSUMER_IDLE_DISCONNECT_TIMEOUT = "consumer_idle_disconnect_timeout";
+  private Integer consumerIdleDisconnectTimeout = 0;
 
   public static final String JSON_PROPERTY_CONSUMER_REQUEST_MAX_BYTES = "consumer_request_max_bytes";
   private Integer consumerRequestMaxBytes = 67108864;
@@ -357,6 +361,33 @@ public class JsonSchemaKafkaRest {
   }
 
 
+  public JsonSchemaKafkaRest consumerIdleDisconnectTimeout(Integer consumerIdleDisconnectTimeout) {
+    this.consumerIdleDisconnectTimeout = consumerIdleDisconnectTimeout;
+    return this;
+  }
+
+   /**
+   * Specifies the maximum duration (in seconds) a client can remain idle before it is deleted. If a consumer is inactive, it will exit the consumer group, and its state will be discarded. A value of 0 (default) indicates that the consumer will not be disconnected automatically due to inactivity.
+   * minimum: 0
+   * maximum: 2147483647
+   * @return consumerIdleDisconnectTimeout
+  **/
+  @javax.annotation.Nullable
+  @JsonProperty(JSON_PROPERTY_CONSUMER_IDLE_DISCONNECT_TIMEOUT)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public Integer getConsumerIdleDisconnectTimeout() {
+    return consumerIdleDisconnectTimeout;
+  }
+
+
+  @JsonProperty(JSON_PROPERTY_CONSUMER_IDLE_DISCONNECT_TIMEOUT)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+  public void setConsumerIdleDisconnectTimeout(Integer consumerIdleDisconnectTimeout) {
+    this.consumerIdleDisconnectTimeout = consumerIdleDisconnectTimeout;
+  }
+
+
   public JsonSchemaKafkaRest consumerRequestMaxBytes(Integer consumerRequestMaxBytes) {
     this.consumerRequestMaxBytes = consumerRequestMaxBytes;
     return this;
@@ -507,6 +538,7 @@ public class JsonSchemaKafkaRest {
         Objects.equals(this.nameStrategy, jsonSchemaKafkaRest.nameStrategy) &&
         Objects.equals(this.consumerEnableAutoCommit, jsonSchemaKafkaRest.consumerEnableAutoCommit) &&
         Objects.equals(this.producerAcks, jsonSchemaKafkaRest.producerAcks) &&
+        Objects.equals(this.consumerIdleDisconnectTimeout, jsonSchemaKafkaRest.consumerIdleDisconnectTimeout) &&
         Objects.equals(this.consumerRequestMaxBytes, jsonSchemaKafkaRest.consumerRequestMaxBytes) &&
         Objects.equals(this.producerMaxRequestSize, jsonSchemaKafkaRest.producerMaxRequestSize) &&
         Objects.equals(this.simpleconsumerPoolSizeMax, jsonSchemaKafkaRest.simpleconsumerPoolSizeMax) &&
@@ -516,7 +548,7 @@ public class JsonSchemaKafkaRest {
 
   @Override
   public int hashCode() {
-    return Objects.hash(producerCompressionType, nameStrategyValidation, nameStrategy, consumerEnableAutoCommit, producerAcks, consumerRequestMaxBytes, producerMaxRequestSize, simpleconsumerPoolSizeMax, producerLingerMs, consumerRequestTimeoutMs);
+    return Objects.hash(producerCompressionType, nameStrategyValidation, nameStrategy, consumerEnableAutoCommit, producerAcks, consumerIdleDisconnectTimeout, consumerRequestMaxBytes, producerMaxRequestSize, simpleconsumerPoolSizeMax, producerLingerMs, consumerRequestTimeoutMs);
   }
 
   @Override
@@ -528,6 +560,7 @@ public class JsonSchemaKafkaRest {
     sb.append("    nameStrategy: ").append(toIndentedString(nameStrategy)).append("\n");
     sb.append("    consumerEnableAutoCommit: ").append(toIndentedString(consumerEnableAutoCommit)).append("\n");
     sb.append("    producerAcks: ").append(toIndentedString(producerAcks)).append("\n");
+    sb.append("    consumerIdleDisconnectTimeout: ").append(toIndentedString(consumerIdleDisconnectTimeout)).append("\n");
     sb.append("    consumerRequestMaxBytes: ").append(toIndentedString(consumerRequestMaxBytes)).append("\n");
     sb.append("    producerMaxRequestSize: ").append(toIndentedString(producerMaxRequestSize)).append("\n");
     sb.append("    simpleconsumerPoolSizeMax: ").append(toIndentedString(simpleconsumerPoolSizeMax)).append("\n");
@@ -603,6 +636,11 @@ public class JsonSchemaKafkaRest {
     // add `producer_acks` to the URL query string
     if (getProducerAcks() != null) {
       joiner.add(String.format("%sproducer_acks%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getProducerAcks()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
+    }
+
+    // add `consumer_idle_disconnect_timeout` to the URL query string
+    if (getConsumerIdleDisconnectTimeout() != null) {
+      joiner.add(String.format("%sconsumer_idle_disconnect_timeout%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getConsumerIdleDisconnectTimeout()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
     }
 
     // add `consumer_request_max_bytes` to the URL query string

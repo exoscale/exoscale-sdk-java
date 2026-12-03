@@ -46,6 +46,54 @@ public class JsonSchemaSchemaRegistryTest {
     }
 
     /**
+     * Test the property 'retriableErrorsSilenced'
+     */
+    @Test
+    public void retriableErrorsSilencedTest() {
+        // TODO: test retriableErrorsSilenced
+    }
+
+    /**
+     * Test the property 'saslOauthbearerAuthenticationEnabled'
+     */
+    @Test
+    public void saslOauthbearerAuthenticationEnabledTest() {
+        // TODO: test saslOauthbearerAuthenticationEnabled
+    }
+
+    /**
+     * Test the property 'saslOauthbearerAuthorizationEnabled'
+     */
+    @Test
+    public void saslOauthbearerAuthorizationEnabledTest() {
+        // TODO: test saslOauthbearerAuthorizationEnabled
+    }
+
+    /**
+     * Test the property 'saslOauthbearerMethodRoles'
+     */
+    @Test
+    public void saslOauthbearerMethodRolesTest() {
+        // TODO: test saslOauthbearerMethodRoles
+    }
+
+    /**
+     * Test the property 'saslOauthbearerRolesClaimPath'
+     */
+    @Test
+    public void saslOauthbearerRolesClaimPathTest() {
+        // TODO: test saslOauthbearerRolesClaimPath
+    }
+
+    /**
+     * Test the property 'schemaReaderStrictMode'
+     */
+    @Test
+    public void schemaReaderStrictModeTest() {
+        // TODO: test schemaReaderStrictMode
+    }
+
+    /**
      * Test the property 'topicName'
      */
     @Test

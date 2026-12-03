@@ -78,6 +78,14 @@ public class JsonSchemaKafkaConnectTest {
     }
 
     /**
+     * Test the property 'preferIpv6AddressEnable'
+     */
+    @Test
+    public void preferIpv6AddressEnableTest() {
+        // TODO: test preferIpv6AddressEnable
+    }
+
+    /**
      * Test the property 'scheduledRebalanceMaxDelayMs'
      */
     @Test

@@ -33,12 +33,36 @@ import com.fasterxml.jackson.annotation.JsonPropertyOrder;
  */
 @JsonPropertyOrder({
   JsonSchemaSchemaRegistry.JSON_PROPERTY_LEADER_ELIGIBILITY,
+  JsonSchemaSchemaRegistry.JSON_PROPERTY_RETRIABLE_ERRORS_SILENCED,
+  JsonSchemaSchemaRegistry.JSON_PROPERTY_SASL_OAUTHBEARER_AUTHENTICATION_ENABLED,
+  JsonSchemaSchemaRegistry.JSON_PROPERTY_SASL_OAUTHBEARER_AUTHORIZATION_ENABLED,
+  JsonSchemaSchemaRegistry.JSON_PROPERTY_SASL_OAUTHBEARER_METHOD_ROLES,
+  JsonSchemaSchemaRegistry.JSON_PROPERTY_SASL_OAUTHBEARER_ROLES_CLAIM_PATH,
+  JsonSchemaSchemaRegistry.JSON_PROPERTY_SCHEMA_READER_STRICT_MODE,
   JsonSchemaSchemaRegistry.JSON_PROPERTY_TOPIC_NAME
 })
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.4.0")
 public class JsonSchemaSchemaRegistry {
   public static final String JSON_PROPERTY_LEADER_ELIGIBILITY = "leader_eligibility";
   private Boolean leaderEligibility;
+
+  public static final String JSON_PROPERTY_RETRIABLE_ERRORS_SILENCED = "retriable_errors_silenced";
+  private Boolean retriableErrorsSilenced;
+
+  public static final String JSON_PROPERTY_SASL_OAUTHBEARER_AUTHENTICATION_ENABLED = "sasl_oauthbearer_authentication_enabled";
+  private Boolean saslOauthbearerAuthenticationEnabled;
+
+  public static final String JSON_PROPERTY_SASL_OAUTHBEARER_AUTHORIZATION_ENABLED = "sasl_oauthbearer_authorization_enabled";
+  private Boolean saslOauthbearerAuthorizationEnabled;
+
+  public static final String JSON_PROPERTY_SASL_OAUTHBEARER_METHOD_ROLES = "sasl_oauthbearer_method_roles";
+  private String saslOauthbearerMethodRoles;
+
+  public static final String JSON_PROPERTY_SASL_OAUTHBEARER_ROLES_CLAIM_PATH = "sasl_oauthbearer_roles_claim_path";
+  private String saslOauthbearerRolesClaimPath;
+
+  public static final String JSON_PROPERTY_SCHEMA_READER_STRICT_MODE = "schema_reader_strict_mode";
+  private Boolean schemaReaderStrictMode;
 
   public static final String JSON_PROPERTY_TOPIC_NAME = "topic_name";
   private String topicName;
@@ -68,6 +92,156 @@ public class JsonSchemaSchemaRegistry {
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
   public void setLeaderEligibility(Boolean leaderEligibility) {
     this.leaderEligibility = leaderEligibility;
+  }
+
+
+  public JsonSchemaSchemaRegistry retriableErrorsSilenced(Boolean retriableErrorsSilenced) {
+    this.retriableErrorsSilenced = retriableErrorsSilenced;
+    return this;
+  }
+
+   /**
+   * If enabled, kafka errors which can be retried or custom errors specified for the service will not be raised, instead, a warning log is emitted. This will denoise issue tracking systems, i.e. sentry. Defaults to &#x60;true&#x60;.
+   * @return retriableErrorsSilenced
+  **/
+  @javax.annotation.Nullable
+  @JsonProperty(JSON_PROPERTY_RETRIABLE_ERRORS_SILENCED)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public Boolean getRetriableErrorsSilenced() {
+    return retriableErrorsSilenced;
+  }
+
+
+  @JsonProperty(JSON_PROPERTY_RETRIABLE_ERRORS_SILENCED)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+  public void setRetriableErrorsSilenced(Boolean retriableErrorsSilenced) {
+    this.retriableErrorsSilenced = retriableErrorsSilenced;
+  }
+
+
+  public JsonSchemaSchemaRegistry saslOauthbearerAuthenticationEnabled(Boolean saslOauthbearerAuthenticationEnabled) {
+    this.saslOauthbearerAuthenticationEnabled = saslOauthbearerAuthenticationEnabled;
+    return this;
+  }
+
+   /**
+   * If enabled, the Schema Registry validates OAuth 2.0/OIDC JWT bearer tokens. Requires &#x60;sasl_oauthbearer_jwks_endpoint_url&#x60;, &#x60;sasl_oauthbearer_expected_issuer&#x60;, and &#x60;sasl_oauthbearer_expected_audience&#x60; under &#x60;kafka&#x60;. Defaults to &#x60;false&#x60;.
+   * @return saslOauthbearerAuthenticationEnabled
+  **/
+  @javax.annotation.Nullable
+  @JsonProperty(JSON_PROPERTY_SASL_OAUTHBEARER_AUTHENTICATION_ENABLED)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public Boolean getSaslOauthbearerAuthenticationEnabled() {
+    return saslOauthbearerAuthenticationEnabled;
+  }
+
+
+  @JsonProperty(JSON_PROPERTY_SASL_OAUTHBEARER_AUTHENTICATION_ENABLED)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+  public void setSaslOauthbearerAuthenticationEnabled(Boolean saslOauthbearerAuthenticationEnabled) {
+    this.saslOauthbearerAuthenticationEnabled = saslOauthbearerAuthenticationEnabled;
+  }
+
+
+  public JsonSchemaSchemaRegistry saslOauthbearerAuthorizationEnabled(Boolean saslOauthbearerAuthorizationEnabled) {
+    this.saslOauthbearerAuthorizationEnabled = saslOauthbearerAuthorizationEnabled;
+    return this;
+  }
+
+   /**
+   * If enabled, the Schema Registry enforces role-based authorization using the JWT roles claim. It also enables &#x60;sasl_oauthbearer_authentication_enabled&#x60; if it isn&#39;t already enabled. Authorization requires authentication. Defaults to &#x60;false&#x60;.
+   * @return saslOauthbearerAuthorizationEnabled
+  **/
+  @javax.annotation.Nullable
+  @JsonProperty(JSON_PROPERTY_SASL_OAUTHBEARER_AUTHORIZATION_ENABLED)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public Boolean getSaslOauthbearerAuthorizationEnabled() {
+    return saslOauthbearerAuthorizationEnabled;
+  }
+
+
+  @JsonProperty(JSON_PROPERTY_SASL_OAUTHBEARER_AUTHORIZATION_ENABLED)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+  public void setSaslOauthbearerAuthorizationEnabled(Boolean saslOauthbearerAuthorizationEnabled) {
+    this.saslOauthbearerAuthorizationEnabled = saslOauthbearerAuthorizationEnabled;
+  }
+
+
+  public JsonSchemaSchemaRegistry saslOauthbearerMethodRoles(String saslOauthbearerMethodRoles) {
+    this.saslOauthbearerMethodRoles = saslOauthbearerMethodRoles;
+    return this;
+  }
+
+   /**
+   * Maps HTTP methods to allowed roles. Use a JSON object with &#x60;GET&#x60;, &#x60;POST&#x60;, &#x60;PUT&#x60;, and &#x60;DELETE&#x60; keys mapped to arrays of roles. Role names use the &#x60;karapace.&#x60; prefix. Example: &#x60;{\&quot;GET\&quot;: [\&quot;karapace.schema:read\&quot;], \&quot;POST\&quot;: [], \&quot;PUT\&quot;: [], \&quot;DELETE\&quot;: []}&#x60;.
+   * @return saslOauthbearerMethodRoles
+  **/
+  @javax.annotation.Nullable
+  @JsonProperty(JSON_PROPERTY_SASL_OAUTHBEARER_METHOD_ROLES)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public String getSaslOauthbearerMethodRoles() {
+    return saslOauthbearerMethodRoles;
+  }
+
+
+  @JsonProperty(JSON_PROPERTY_SASL_OAUTHBEARER_METHOD_ROLES)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+  public void setSaslOauthbearerMethodRoles(String saslOauthbearerMethodRoles) {
+    this.saslOauthbearerMethodRoles = saslOauthbearerMethodRoles;
+  }
+
+
+  public JsonSchemaSchemaRegistry saslOauthbearerRolesClaimPath(String saslOauthbearerRolesClaimPath) {
+    this.saslOauthbearerRolesClaimPath = saslOauthbearerRolesClaimPath;
+    return this;
+  }
+
+   /**
+   * The JSON path the Schema Registry uses to find the roles claim in the JWT. Defaults to &#x60;resource_access.karapace.roles&#x60;.
+   * @return saslOauthbearerRolesClaimPath
+  **/
+  @javax.annotation.Nullable
+  @JsonProperty(JSON_PROPERTY_SASL_OAUTHBEARER_ROLES_CLAIM_PATH)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public String getSaslOauthbearerRolesClaimPath() {
+    return saslOauthbearerRolesClaimPath;
+  }
+
+
+  @JsonProperty(JSON_PROPERTY_SASL_OAUTHBEARER_ROLES_CLAIM_PATH)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+  public void setSaslOauthbearerRolesClaimPath(String saslOauthbearerRolesClaimPath) {
+    this.saslOauthbearerRolesClaimPath = saslOauthbearerRolesClaimPath;
+  }
+
+
+  public JsonSchemaSchemaRegistry schemaReaderStrictMode(Boolean schemaReaderStrictMode) {
+    this.schemaReaderStrictMode = schemaReaderStrictMode;
+    return this;
+  }
+
+   /**
+   * If enabled, causes the Karapace schema-registry service to shutdown when there are invalid schema records in the &#x60;_schemas&#x60; topic. Defaults to &#x60;false&#x60;.
+   * @return schemaReaderStrictMode
+  **/
+  @javax.annotation.Nullable
+  @JsonProperty(JSON_PROPERTY_SCHEMA_READER_STRICT_MODE)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public Boolean getSchemaReaderStrictMode() {
+    return schemaReaderStrictMode;
+  }
+
+
+  @JsonProperty(JSON_PROPERTY_SCHEMA_READER_STRICT_MODE)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+  public void setSchemaReaderStrictMode(Boolean schemaReaderStrictMode) {
+    this.schemaReaderStrictMode = schemaReaderStrictMode;
   }
 
 
@@ -109,12 +283,18 @@ public class JsonSchemaSchemaRegistry {
     }
     JsonSchemaSchemaRegistry jsonSchemaSchemaRegistry = (JsonSchemaSchemaRegistry) o;
     return Objects.equals(this.leaderEligibility, jsonSchemaSchemaRegistry.leaderEligibility) &&
+        Objects.equals(this.retriableErrorsSilenced, jsonSchemaSchemaRegistry.retriableErrorsSilenced) &&
+        Objects.equals(this.saslOauthbearerAuthenticationEnabled, jsonSchemaSchemaRegistry.saslOauthbearerAuthenticationEnabled) &&
+        Objects.equals(this.saslOauthbearerAuthorizationEnabled, jsonSchemaSchemaRegistry.saslOauthbearerAuthorizationEnabled) &&
+        Objects.equals(this.saslOauthbearerMethodRoles, jsonSchemaSchemaRegistry.saslOauthbearerMethodRoles) &&
+        Objects.equals(this.saslOauthbearerRolesClaimPath, jsonSchemaSchemaRegistry.saslOauthbearerRolesClaimPath) &&
+        Objects.equals(this.schemaReaderStrictMode, jsonSchemaSchemaRegistry.schemaReaderStrictMode) &&
         Objects.equals(this.topicName, jsonSchemaSchemaRegistry.topicName);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(leaderEligibility, topicName);
+    return Objects.hash(leaderEligibility, retriableErrorsSilenced, saslOauthbearerAuthenticationEnabled, saslOauthbearerAuthorizationEnabled, saslOauthbearerMethodRoles, saslOauthbearerRolesClaimPath, schemaReaderStrictMode, topicName);
   }
 
   @Override
@@ -122,6 +302,12 @@ public class JsonSchemaSchemaRegistry {
     StringBuilder sb = new StringBuilder();
     sb.append("class JsonSchemaSchemaRegistry {\n");
     sb.append("    leaderEligibility: ").append(toIndentedString(leaderEligibility)).append("\n");
+    sb.append("    retriableErrorsSilenced: ").append(toIndentedString(retriableErrorsSilenced)).append("\n");
+    sb.append("    saslOauthbearerAuthenticationEnabled: ").append(toIndentedString(saslOauthbearerAuthenticationEnabled)).append("\n");
+    sb.append("    saslOauthbearerAuthorizationEnabled: ").append(toIndentedString(saslOauthbearerAuthorizationEnabled)).append("\n");
+    sb.append("    saslOauthbearerMethodRoles: ").append(toIndentedString(saslOauthbearerMethodRoles)).append("\n");
+    sb.append("    saslOauthbearerRolesClaimPath: ").append(toIndentedString(saslOauthbearerRolesClaimPath)).append("\n");
+    sb.append("    schemaReaderStrictMode: ").append(toIndentedString(schemaReaderStrictMode)).append("\n");
     sb.append("    topicName: ").append(toIndentedString(topicName)).append("\n");
     sb.append("}");
     return sb.toString();
@@ -173,6 +359,36 @@ public class JsonSchemaSchemaRegistry {
     // add `leader_eligibility` to the URL query string
     if (getLeaderEligibility() != null) {
       joiner.add(String.format("%sleader_eligibility%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getLeaderEligibility()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
+    }
+
+    // add `retriable_errors_silenced` to the URL query string
+    if (getRetriableErrorsSilenced() != null) {
+      joiner.add(String.format("%sretriable_errors_silenced%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getRetriableErrorsSilenced()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
+    }
+
+    // add `sasl_oauthbearer_authentication_enabled` to the URL query string
+    if (getSaslOauthbearerAuthenticationEnabled() != null) {
+      joiner.add(String.format("%ssasl_oauthbearer_authentication_enabled%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getSaslOauthbearerAuthenticationEnabled()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
+    }
+
+    // add `sasl_oauthbearer_authorization_enabled` to the URL query string
+    if (getSaslOauthbearerAuthorizationEnabled() != null) {
+      joiner.add(String.format("%ssasl_oauthbearer_authorization_enabled%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getSaslOauthbearerAuthorizationEnabled()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
+    }
+
+    // add `sasl_oauthbearer_method_roles` to the URL query string
+    if (getSaslOauthbearerMethodRoles() != null) {
+      joiner.add(String.format("%ssasl_oauthbearer_method_roles%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getSaslOauthbearerMethodRoles()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
+    }
+
+    // add `sasl_oauthbearer_roles_claim_path` to the URL query string
+    if (getSaslOauthbearerRolesClaimPath() != null) {
+      joiner.add(String.format("%ssasl_oauthbearer_roles_claim_path%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getSaslOauthbearerRolesClaimPath()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
+    }
+
+    // add `schema_reader_strict_mode` to the URL query string
+    if (getSchemaReaderStrictMode() != null) {
+      joiner.add(String.format("%sschema_reader_strict_mode%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getSchemaReaderStrictMode()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
     }
 
     // add `topic_name` to the URL query string

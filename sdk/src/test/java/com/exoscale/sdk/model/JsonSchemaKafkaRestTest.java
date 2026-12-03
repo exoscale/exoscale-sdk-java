@@ -78,6 +78,14 @@ public class JsonSchemaKafkaRestTest {
     }
 
     /**
+     * Test the property 'consumerIdleDisconnectTimeout'
+     */
+    @Test
+    public void consumerIdleDisconnectTimeoutTest() {
+        // TODO: test consumerIdleDisconnectTimeout
+    }
+
+    /**
      * Test the property 'consumerRequestMaxBytes'
      */
     @Test

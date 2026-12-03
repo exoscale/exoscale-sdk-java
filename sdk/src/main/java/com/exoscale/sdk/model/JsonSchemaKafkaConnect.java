@@ -37,6 +37,7 @@ import com.fasterxml.jackson.annotation.JsonPropertyOrder;
   JsonSchemaKafkaConnect.JSON_PROPERTY_PRODUCER_COMPRESSION_TYPE,
   JsonSchemaKafkaConnect.JSON_PROPERTY_CONNECTOR_CLIENT_CONFIG_OVERRIDE_POLICY,
   JsonSchemaKafkaConnect.JSON_PROPERTY_OFFSET_FLUSH_INTERVAL_MS,
+  JsonSchemaKafkaConnect.JSON_PROPERTY_PREFER_IPV6_ADDRESS_ENABLE,
   JsonSchemaKafkaConnect.JSON_PROPERTY_SCHEDULED_REBALANCE_MAX_DELAY_MS,
   JsonSchemaKafkaConnect.JSON_PROPERTY_CONSUMER_FETCH_MAX_BYTES,
   JsonSchemaKafkaConnect.JSON_PROPERTY_CONSUMER_MAX_PARTITION_FETCH_BYTES,
@@ -141,6 +142,9 @@ public class JsonSchemaKafkaConnect {
 
   public static final String JSON_PROPERTY_OFFSET_FLUSH_INTERVAL_MS = "offset_flush_interval_ms";
   private Integer offsetFlushIntervalMs;
+
+  public static final String JSON_PROPERTY_PREFER_IPV6_ADDRESS_ENABLE = "prefer_ipv6_address_enable";
+  private Boolean preferIpv6AddressEnable = false;
 
   public static final String JSON_PROPERTY_SCHEDULED_REBALANCE_MAX_DELAY_MS = "scheduled_rebalance_max_delay_ms";
   private Integer scheduledRebalanceMaxDelayMs;
@@ -376,6 +380,31 @@ public class JsonSchemaKafkaConnect {
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
   public void setOffsetFlushIntervalMs(Integer offsetFlushIntervalMs) {
     this.offsetFlushIntervalMs = offsetFlushIntervalMs;
+  }
+
+
+  public JsonSchemaKafkaConnect preferIpv6AddressEnable(Boolean preferIpv6AddressEnable) {
+    this.preferIpv6AddressEnable = preferIpv6AddressEnable;
+    return this;
+  }
+
+   /**
+   * When enabled, connectors will automatically resolve IPv6 addresses from external server names configured with dual-stack.
+   * @return preferIpv6AddressEnable
+  **/
+  @javax.annotation.Nullable
+  @JsonProperty(JSON_PROPERTY_PREFER_IPV6_ADDRESS_ENABLE)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public Boolean getPreferIpv6AddressEnable() {
+    return preferIpv6AddressEnable;
+  }
+
+
+  @JsonProperty(JSON_PROPERTY_PREFER_IPV6_ADDRESS_ENABLE)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+  public void setPreferIpv6AddressEnable(Boolean preferIpv6AddressEnable) {
+    this.preferIpv6AddressEnable = preferIpv6AddressEnable;
   }
 
 
@@ -689,6 +718,7 @@ public class JsonSchemaKafkaConnect {
         Objects.equals(this.producerCompressionType, jsonSchemaKafkaConnect.producerCompressionType) &&
         Objects.equals(this.connectorClientConfigOverridePolicy, jsonSchemaKafkaConnect.connectorClientConfigOverridePolicy) &&
         Objects.equals(this.offsetFlushIntervalMs, jsonSchemaKafkaConnect.offsetFlushIntervalMs) &&
+        Objects.equals(this.preferIpv6AddressEnable, jsonSchemaKafkaConnect.preferIpv6AddressEnable) &&
         Objects.equals(this.scheduledRebalanceMaxDelayMs, jsonSchemaKafkaConnect.scheduledRebalanceMaxDelayMs) &&
         Objects.equals(this.consumerFetchMaxBytes, jsonSchemaKafkaConnect.consumerFetchMaxBytes) &&
         Objects.equals(this.consumerMaxPartitionFetchBytes, jsonSchemaKafkaConnect.consumerMaxPartitionFetchBytes) &&
@@ -704,7 +734,7 @@ public class JsonSchemaKafkaConnect {
 
   @Override
   public int hashCode() {
-    return Objects.hash(producerBufferMemory, consumerMaxPollIntervalMs, producerCompressionType, connectorClientConfigOverridePolicy, offsetFlushIntervalMs, scheduledRebalanceMaxDelayMs, consumerFetchMaxBytes, consumerMaxPartitionFetchBytes, offsetFlushTimeoutMs, consumerAutoOffsetReset, producerMaxRequestSize, producerBatchSize, sessionTimeoutMs, producerLingerMs, consumerIsolationLevel, consumerMaxPollRecords);
+    return Objects.hash(producerBufferMemory, consumerMaxPollIntervalMs, producerCompressionType, connectorClientConfigOverridePolicy, offsetFlushIntervalMs, preferIpv6AddressEnable, scheduledRebalanceMaxDelayMs, consumerFetchMaxBytes, consumerMaxPartitionFetchBytes, offsetFlushTimeoutMs, consumerAutoOffsetReset, producerMaxRequestSize, producerBatchSize, sessionTimeoutMs, producerLingerMs, consumerIsolationLevel, consumerMaxPollRecords);
   }
 
   @Override
@@ -716,6 +746,7 @@ public class JsonSchemaKafkaConnect {
     sb.append("    producerCompressionType: ").append(toIndentedString(producerCompressionType)).append("\n");
     sb.append("    connectorClientConfigOverridePolicy: ").append(toIndentedString(connectorClientConfigOverridePolicy)).append("\n");
     sb.append("    offsetFlushIntervalMs: ").append(toIndentedString(offsetFlushIntervalMs)).append("\n");
+    sb.append("    preferIpv6AddressEnable: ").append(toIndentedString(preferIpv6AddressEnable)).append("\n");
     sb.append("    scheduledRebalanceMaxDelayMs: ").append(toIndentedString(scheduledRebalanceMaxDelayMs)).append("\n");
     sb.append("    consumerFetchMaxBytes: ").append(toIndentedString(consumerFetchMaxBytes)).append("\n");
     sb.append("    consumerMaxPartitionFetchBytes: ").append(toIndentedString(consumerMaxPartitionFetchBytes)).append("\n");
@@ -797,6 +828,11 @@ public class JsonSchemaKafkaConnect {
     // add `offset_flush_interval_ms` to the URL query string
     if (getOffsetFlushIntervalMs() != null) {
       joiner.add(String.format("%soffset_flush_interval_ms%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getOffsetFlushIntervalMs()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
+    }
+
+    // add `prefer_ipv6_address_enable` to the URL query string
+    if (getPreferIpv6AddressEnable() != null) {
+      joiner.add(String.format("%sprefer_ipv6_address_enable%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getPreferIpv6AddressEnable()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
     }
 
     // add `scheduled_rebalance_max_delay_ms` to the URL query string

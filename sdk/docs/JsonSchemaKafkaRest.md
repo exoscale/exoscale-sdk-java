@@ -12,6 +12,7 @@
 |**nameStrategy** | [**NameStrategyEnum**](#NameStrategyEnum) | Name strategy to use when selecting subject for storing schemas |  [optional] |
 |**consumerEnableAutoCommit** | **Boolean** | If true the consumer&#39;s offset will be periodically committed to Kafka in the background |  [optional] |
 |**producerAcks** | [**ProducerAcksEnum**](#ProducerAcksEnum) | The number of acknowledgments the producer requires the leader to have received before considering a request complete. If set to &#39;all&#39; or &#39;-1&#39;, the leader will wait for the full set of in-sync replicas to acknowledge the record. |  [optional] |
+|**consumerIdleDisconnectTimeout** | **Integer** | Specifies the maximum duration (in seconds) a client can remain idle before it is deleted. If a consumer is inactive, it will exit the consumer group, and its state will be discarded. A value of 0 (default) indicates that the consumer will not be disconnected automatically due to inactivity. |  [optional] |
 |**consumerRequestMaxBytes** | **Integer** | Maximum number of bytes in unencoded message keys and values by a single request |  [optional] |
 |**producerMaxRequestSize** | **Integer** | The maximum size of a request in bytes. Note that Kafka broker can also cap the record batch size. |  [optional] |
 |**simpleconsumerPoolSizeMax** | **Integer** | Maximum number of SimpleConsumers that can be instantiated per broker |  [optional] |

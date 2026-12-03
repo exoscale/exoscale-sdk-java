@@ -39,11 +39,35 @@ public class JsonSchemaKafkaTest {
     }
 
     /**
+     * Test the property 'groupShareMaxGroups'
+     */
+    @Test
+    public void groupShareMaxGroupsTest() {
+        // TODO: test groupShareMaxGroups
+    }
+
+    /**
      * Test the property 'saslOauthbearerExpectedAudience'
      */
     @Test
     public void saslOauthbearerExpectedAudienceTest() {
         // TODO: test saslOauthbearerExpectedAudience
+    }
+
+    /**
+     * Test the property 'logMessageTimestampBeforeMaxMs'
+     */
+    @Test
+    public void logMessageTimestampBeforeMaxMsTest() {
+        // TODO: test logMessageTimestampBeforeMaxMs
+    }
+
+    /**
+     * Test the property 'logMessageTimestampAfterMaxMs'
+     */
+    @Test
+    public void logMessageTimestampAfterMaxMsTest() {
+        // TODO: test logMessageTimestampAfterMaxMs
     }
 
     /**
@@ -68,6 +92,14 @@ public class JsonSchemaKafkaTest {
     @Test
     public void saslOauthbearerJwksEndpointUrlTest() {
         // TODO: test saslOauthbearerJwksEndpointUrl
+    }
+
+    /**
+     * Test the property 'includeDenials'
+     */
+    @Test
+    public void includeDenialsTest() {
+        // TODO: test includeDenials
     }
 
     /**
@@ -111,11 +143,35 @@ public class JsonSchemaKafkaTest {
     }
 
     /**
+     * Test the property 'groupConsumerHeartbeatIntervalMs'
+     */
+    @Test
+    public void groupConsumerHeartbeatIntervalMsTest() {
+        // TODO: test groupConsumerHeartbeatIntervalMs
+    }
+
+    /**
+     * Test the property 'recordType'
+     */
+    @Test
+    public void recordTypeTest() {
+        // TODO: test recordType
+    }
+
+    /**
      * Test the property 'replicaFetchMaxBytes'
      */
     @Test
     public void replicaFetchMaxBytesTest() {
         // TODO: test replicaFetchMaxBytes
+    }
+
+    /**
+     * Test the property 'groupConsumerMinSessionTimeoutMs'
+     */
+    @Test
+    public void groupConsumerMinSessionTimeoutMsTest() {
+        // TODO: test groupConsumerMinSessionTimeoutMs
     }
 
     /**
@@ -151,6 +207,22 @@ public class JsonSchemaKafkaTest {
     }
 
     /**
+     * Test the property 'groupShareDeliveryCountLimit'
+     */
+    @Test
+    public void groupShareDeliveryCountLimitTest() {
+        // TODO: test groupShareDeliveryCountLimit
+    }
+
+    /**
+     * Test the property 'aggregationPeriodSec'
+     */
+    @Test
+    public void aggregationPeriodSecTest() {
+        // TODO: test aggregationPeriodSec
+    }
+
+    /**
      * Test the property 'connectionsMaxIdleMs'
      */
     @Test
@@ -164,6 +236,14 @@ public class JsonSchemaKafkaTest {
     @Test
     public void logFlushIntervalMsTest() {
         // TODO: test logFlushIntervalMs
+    }
+
+    /**
+     * Test the property 'groupConsumerSessionTimeoutMs'
+     */
+    @Test
+    public void groupConsumerSessionTimeoutMsTest() {
+        // TODO: test groupConsumerSessionTimeoutMs
     }
 
     /**
@@ -188,6 +268,30 @@ public class JsonSchemaKafkaTest {
     @Test
     public void messageMaxBytesTest() {
         // TODO: test messageMaxBytes
+    }
+
+    /**
+     * Test the property 'groupSharePartitionMaxRecordLocks'
+     */
+    @Test
+    public void groupSharePartitionMaxRecordLocksTest() {
+        // TODO: test groupSharePartitionMaxRecordLocks
+    }
+
+    /**
+     * Test the property 'groupShareMinSessionTimeoutMs'
+     */
+    @Test
+    public void groupShareMinSessionTimeoutMsTest() {
+        // TODO: test groupShareMinSessionTimeoutMs
+    }
+
+    /**
+     * Test the property 'groupShareMaxSize'
+     */
+    @Test
+    public void groupShareMaxSizeTest() {
+        // TODO: test groupShareMaxSize
     }
 
     /**
@@ -223,11 +327,35 @@ public class JsonSchemaKafkaTest {
     }
 
     /**
+     * Test the property 'saslOauthbearerAllowUnverifiedIssuer'
+     */
+    @Test
+    public void saslOauthbearerAllowUnverifiedIssuerTest() {
+        // TODO: test saslOauthbearerAllowUnverifiedIssuer
+    }
+
+    /**
      * Test the property 'transactionPartitionVerificationEnable'
      */
     @Test
     public void transactionPartitionVerificationEnableTest() {
         // TODO: test transactionPartitionVerificationEnable
+    }
+
+    /**
+     * Test the property 'groupShareHeartbeatIntervalMs'
+     */
+    @Test
+    public void groupShareHeartbeatIntervalMsTest() {
+        // TODO: test groupShareHeartbeatIntervalMs
+    }
+
+    /**
+     * Test the property 'groupConsumerMaxSessionTimeoutMs'
+     */
+    @Test
+    public void groupConsumerMaxSessionTimeoutMsTest() {
+        // TODO: test groupConsumerMaxSessionTimeoutMs
     }
 
     /**
@@ -247,11 +375,27 @@ public class JsonSchemaKafkaTest {
     }
 
     /**
+     * Test the property 'groupShareRecordLockDurationMs'
+     */
+    @Test
+    public void groupShareRecordLockDurationMsTest() {
+        // TODO: test groupShareRecordLockDurationMs
+    }
+
+    /**
      * Test the property 'producerPurgatoryPurgeIntervalRequests'
      */
     @Test
     public void producerPurgatoryPurgeIntervalRequestsTest() {
         // TODO: test producerPurgatoryPurgeIntervalRequests
+    }
+
+    /**
+     * Test the property 'groupShareMaxHeartbeatIntervalMs'
+     */
+    @Test
+    public void groupShareMaxHeartbeatIntervalMsTest() {
+        // TODO: test groupShareMaxHeartbeatIntervalMs
     }
 
     /**
@@ -271,11 +415,43 @@ public class JsonSchemaKafkaTest {
     }
 
     /**
+     * Test the property 'groupBy'
+     */
+    @Test
+    public void groupByTest() {
+        // TODO: test groupBy
+    }
+
+    /**
+     * Test the property 'groupShareMinHeartbeatIntervalMs'
+     */
+    @Test
+    public void groupShareMinHeartbeatIntervalMsTest() {
+        // TODO: test groupShareMinHeartbeatIntervalMs
+    }
+
+    /**
      * Test the property 'compressionType'
      */
     @Test
     public void compressionTypeTest() {
         // TODO: test compressionType
+    }
+
+    /**
+     * Test the property 'groupConsumerMaxHeartbeatIntervalMs'
+     */
+    @Test
+    public void groupConsumerMaxHeartbeatIntervalMsTest() {
+        // TODO: test groupConsumerMaxHeartbeatIntervalMs
+    }
+
+    /**
+     * Test the property 'groupShareSessionTimeoutMs'
+     */
+    @Test
+    public void groupShareSessionTimeoutMsTest() {
+        // TODO: test groupShareSessionTimeoutMs
     }
 
     /**
@@ -319,11 +495,35 @@ public class JsonSchemaKafkaTest {
     }
 
     /**
+     * Test the property 'groupShareMaxSessionTimeoutMs'
+     */
+    @Test
+    public void groupShareMaxSessionTimeoutMsTest() {
+        // TODO: test groupShareMaxSessionTimeoutMs
+    }
+
+    /**
      * Test the property 'logRetentionHours'
      */
     @Test
     public void logRetentionHoursTest() {
         // TODO: test logRetentionHours
+    }
+
+    /**
+     * Test the property 'saslOauthbearerAllowUnverifiedAudience'
+     */
+    @Test
+    public void saslOauthbearerAllowUnverifiedAudienceTest() {
+        // TODO: test saslOauthbearerAllowUnverifiedAudience
+    }
+
+    /**
+     * Test the property 'groupCoordinatorRebalanceProtocols'
+     */
+    @Test
+    public void groupCoordinatorRebalanceProtocolsTest() {
+        // TODO: test groupCoordinatorRebalanceProtocols
     }
 
     /**
@@ -340,6 +540,22 @@ public class JsonSchemaKafkaTest {
     @Test
     public void socketRequestMaxBytesTest() {
         // TODO: test socketRequestMaxBytes
+    }
+
+    /**
+     * Test the property 'groupShareMaxRecordLockDurationMs'
+     */
+    @Test
+    public void groupShareMaxRecordLockDurationMsTest() {
+        // TODO: test groupShareMaxRecordLockDurationMs
+    }
+
+    /**
+     * Test the property 'groupShareMinRecordLockDurationMs'
+     */
+    @Test
+    public void groupShareMinRecordLockDurationMsTest() {
+        // TODO: test groupShareMinRecordLockDurationMs
     }
 
     /**
@@ -372,6 +588,14 @@ public class JsonSchemaKafkaTest {
     @Test
     public void logRetentionMsTest() {
         // TODO: test logRetentionMs
+    }
+
+    /**
+     * Test the property 'groupConsumerMinHeartbeatIntervalMs'
+     */
+    @Test
+    public void groupConsumerMinHeartbeatIntervalMsTest() {
+        // TODO: test groupConsumerMinHeartbeatIntervalMs
     }
 
 }
