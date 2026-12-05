@@ -14,14 +14,12 @@
 |**groupMaxSessionTimeoutMs** | **Integer** | The maximum allowed session timeout for registered consumers. Longer timeouts give consumers more time to process messages in between heartbeats at the cost of a longer time to detect failures. |  [optional] |
 |**logFlushIntervalMessages** | **Integer** | The number of messages accumulated on a log partition before messages are flushed to disk |  [optional] |
 |**saslOauthbearerJwksEndpointUrl** | **String** | OIDC JWKS endpoint URL. By setting this the SASL SSL OAuth2/OIDC authentication is enabled. See also other options for SASL OAuth2/OIDC.  |  [optional] |
-|**includeDenials** | **Boolean** | Whether to include denied authorization attempts in the audit log. |  [optional] |
 |**maxConnectionsPerIp** | **Integer** | The maximum number of connections allowed from each ip address (defaults to 2147483647). |  [optional] |
 |**saslOauthbearerExpectedIssuer** | **String** | Optional setting for the broker to use to verify that the JWT was created by the expected issuer. |  [optional] |
 |**logIndexSizeMaxBytes** | **Integer** | The maximum size in bytes of the offset index |  [optional] |
 |**autoCreateTopicsEnable** | **Boolean** | Enable auto creation of topics |  [optional] |
 |**logIndexIntervalBytes** | **Integer** | The interval with which Kafka adds an entry to the offset index |  [optional] |
 |**groupConsumerHeartbeatIntervalMs** | **Integer** | The heartbeat interval given to the members of a consumer group using the consumer rebalance protocol. Must be between group.consumer.min.heartbeat.interval.ms and group.consumer.max.heartbeat.interval.ms, and lower than group.consumer.session.timeout.ms. (Default: 5000 ms (5 seconds)) Requires Kafka 4.0 or later. |  [optional] |
-|**recordType** | [**RecordTypeEnum**](#RecordTypeEnum) | user_operations records individual Kafka API calls (produce, fetch, etc.). user_activity records higher-level user actions. |  [optional] |
 |**replicaFetchMaxBytes** | **Integer** | The number of bytes of messages to attempt to fetch for each partition (defaults to 1048576). This is not an absolute maximum, if the first record batch in the first non-empty partition of the fetch is larger than this value, the record batch will still be returned to ensure that progress can be made. |  [optional] |
 |**groupConsumerMinSessionTimeoutMs** | **Integer** | The minimum session timeout allowed for consumer group members using the consumer rebalance protocol. Must not be greater than group.consumer.max.session.timeout.ms. (Default: 45000 ms (45 seconds)) Requires Kafka 4.0 or later. |  [optional] |
 |**numPartitions** | **Integer** | Number of partitions for autocreated topics |  [optional] |
@@ -29,7 +27,6 @@
 |**replicaFetchResponseMaxBytes** | **Integer** | Maximum bytes expected for the entire fetch response (defaults to 10485760). Records are fetched in batches, and if the first record batch in the first non-empty partition of the fetch is larger than this value, the record batch will still be returned to ensure that progress can be made. As such, this is not an absolute maximum. |  [optional] |
 |**logMessageTimestampType** | [**LogMessageTimestampTypeEnum**](#LogMessageTimestampTypeEnum) | Define whether the timestamp in the message is message create time or log append time. |  [optional] |
 |**groupShareDeliveryCountLimit** | **Integer** | The maximum delivery attempts for a share-group record. |  [optional] |
-|**aggregationPeriodSec** | **Integer** | Aggregation period in seconds over which audit log entries are batched before being emitted. |  [optional] |
 |**connectionsMaxIdleMs** | **Integer** | Idle connections timeout: the server socket processor threads close the connections that idle for longer than this. |  [optional] |
 |**logFlushIntervalMs** | **Integer** | The maximum time in ms that a message in any topic is kept in memory before flushed to disk. If not set, the value in log.flush.scheduler.interval.ms is used |  [optional] |
 |**groupConsumerSessionTimeoutMs** | **Integer** | The timeout used to detect consumer group member failures when using the consumer rebalance protocol. Must be between group.consumer.min.session.timeout.ms and group.consumer.max.session.timeout.ms. (Default: 45000 ms (45 seconds)) Requires Kafka 4.0 or later. |  [optional] |
@@ -54,8 +51,8 @@
 |**groupShareMaxHeartbeatIntervalMs** | **Integer** | The maximum heartbeat interval allowed for share group members. |  [optional] |
 |**logRetentionBytes** | **Integer** | The maximum size of the log before deleting messages |  [optional] |
 |**minInsyncReplicas** | **Integer** | When a producer sets acks to &#39;all&#39; (or &#39;-1&#39;), min.insync.replicas specifies the minimum number of replicas that must acknowledge a write for the write to be considered successful. |  [optional] |
-|**groupBy** | [**GroupByEnum**](#GroupByEnum) | Group audit log entries by user or by user and IP address. Only valid when record_type is user_operations. |  [optional] |
 |**groupShareMinHeartbeatIntervalMs** | **Integer** | The minimum heartbeat interval allowed for share group members. |  [optional] |
+|**auditLog** | [**KafkaAuditLoggingConfiguration**](KafkaAuditLoggingConfiguration.md) |  |  [optional] |
 |**compressionType** | [**CompressionTypeEnum**](#CompressionTypeEnum) | Specify the final compression type for a given topic. This configuration accepts the standard compression codecs (&#39;gzip&#39;, &#39;snappy&#39;, &#39;lz4&#39;, &#39;zstd&#39;). It additionally accepts &#39;uncompressed&#39; which is equivalent to no compression; and &#39;producer&#39; which means retain the original compression codec set by the producer. |  [optional] |
 |**groupConsumerMaxHeartbeatIntervalMs** | **Integer** | The maximum heartbeat interval allowed for consumer group members using the consumer rebalance protocol. Must not be less than group.consumer.min.heartbeat.interval.ms. (Default: 15000 ms (15 seconds)) Requires Kafka 4.0 or later. |  [optional] |
 |**groupShareSessionTimeoutMs** | **Integer** | The timeout used to detect share group member failures. |  [optional] |
@@ -80,30 +77,12 @@
 
 
 
-## Enum: RecordTypeEnum
-
-| Name | Value |
-|---- | -----|
-| ACTIVITY | &quot;user_activity&quot; |
-| OPERATIONS | &quot;user_operations&quot; |
-
-
-
 ## Enum: LogMessageTimestampTypeEnum
 
 | Name | Value |
 |---- | -----|
 | CREATETIME | &quot;CreateTime&quot; |
 | LOGAPPENDTIME | &quot;LogAppendTime&quot; |
-
-
-
-## Enum: GroupByEnum
-
-| Name | Value |
-|---- | -----|
-| USER | &quot;user&quot; |
-| USER_AND_IP | &quot;user_and_ip&quot; |
 
 
 

@@ -7,7 +7,7 @@ Java SDK for interacting with Exoscale Cloud Services.
 
 - API version: 2.0.0
 
-- Build date: 2026-12-04T07:10:14.250316235Z[Etc/UTC]
+- Build date: 2026-12-05T07:09:11.252061210Z[Etc/UTC]
 
 
 
@@ -32,7 +32,7 @@ Maven users can simply add the below dependency to their `pom.xml` :
 <dependency>
     <groupId>com.exoscale.sdk</groupId>
     <artifactId>sdk</artifactId>
-    <version>0.0.5-SNAPSHOT-c0b2a33</version>
+    <version>0.0.5-SNAPSHOT-9f6fbf9</version>
 </dependency>
 ```
 
@@ -42,7 +42,7 @@ Gradle users can add to their `build.gradle` file, and then specify the dependen
 ```groovy
 
 dependencies {
-  implementation 'com.exoscale.sdk:sdk:0.0.5-SNAPSHOT-c0b2a33'
+  implementation 'com.exoscale.sdk:sdk:0.0.5-SNAPSHOT-9f6fbf9'
 }
 ```
 
@@ -836,6 +836,7 @@ Class | Method | HTTP request | Description
  - [JsonSchemaThanos](sdk/docs/JsonSchemaThanos.md)
  - [JsonSchemaTimescaledb](sdk/docs/JsonSchemaTimescaledb.md)
  - [JsonSchemaValkey](sdk/docs/JsonSchemaValkey.md)
+ - [KafkaAuditLoggingConfiguration](sdk/docs/KafkaAuditLoggingConfiguration.md)
  - [KeyMaterial](sdk/docs/KeyMaterial.md)
  - [KeyRotationConfig](sdk/docs/KeyRotationConfig.md)
  - [KeyStoreHealth](sdk/docs/KeyStoreHealth.md)

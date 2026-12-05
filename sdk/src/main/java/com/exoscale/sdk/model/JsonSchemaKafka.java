@@ -20,6 +20,7 @@ import java.util.Objects;
 import java.util.Map;
 import java.util.HashMap;
 import com.exoscale.sdk.model.ConfigureLogCleanerForTopicCompaction;
+import com.exoscale.sdk.model.KafkaAuditLoggingConfiguration;
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import com.fasterxml.jackson.annotation.JsonCreator;
@@ -40,14 +41,12 @@ import com.fasterxml.jackson.annotation.JsonPropertyOrder;
   JsonSchemaKafka.JSON_PROPERTY_GROUP_MAX_SESSION_TIMEOUT_MS,
   JsonSchemaKafka.JSON_PROPERTY_LOG_FLUSH_INTERVAL_MESSAGES,
   JsonSchemaKafka.JSON_PROPERTY_SASL_OAUTHBEARER_JWKS_ENDPOINT_URL,
-  JsonSchemaKafka.JSON_PROPERTY_INCLUDE_DENIALS,
   JsonSchemaKafka.JSON_PROPERTY_MAX_CONNECTIONS_PER_IP,
   JsonSchemaKafka.JSON_PROPERTY_SASL_OAUTHBEARER_EXPECTED_ISSUER,
   JsonSchemaKafka.JSON_PROPERTY_LOG_INDEX_SIZE_MAX_BYTES,
   JsonSchemaKafka.JSON_PROPERTY_AUTO_CREATE_TOPICS_ENABLE,
   JsonSchemaKafka.JSON_PROPERTY_LOG_INDEX_INTERVAL_BYTES,
   JsonSchemaKafka.JSON_PROPERTY_GROUP_CONSUMER_HEARTBEAT_INTERVAL_MS,
-  JsonSchemaKafka.JSON_PROPERTY_RECORD_TYPE,
   JsonSchemaKafka.JSON_PROPERTY_REPLICA_FETCH_MAX_BYTES,
   JsonSchemaKafka.JSON_PROPERTY_GROUP_CONSUMER_MIN_SESSION_TIMEOUT_MS,
   JsonSchemaKafka.JSON_PROPERTY_NUM_PARTITIONS,
@@ -55,7 +54,6 @@ import com.fasterxml.jackson.annotation.JsonPropertyOrder;
   JsonSchemaKafka.JSON_PROPERTY_REPLICA_FETCH_RESPONSE_MAX_BYTES,
   JsonSchemaKafka.JSON_PROPERTY_LOG_MESSAGE_TIMESTAMP_TYPE,
   JsonSchemaKafka.JSON_PROPERTY_GROUP_SHARE_DELIVERY_COUNT_LIMIT,
-  JsonSchemaKafka.JSON_PROPERTY_AGGREGATION_PERIOD_SEC,
   JsonSchemaKafka.JSON_PROPERTY_CONNECTIONS_MAX_IDLE_MS,
   JsonSchemaKafka.JSON_PROPERTY_LOG_FLUSH_INTERVAL_MS,
   JsonSchemaKafka.JSON_PROPERTY_GROUP_CONSUMER_SESSION_TIMEOUT_MS,
@@ -80,8 +78,8 @@ import com.fasterxml.jackson.annotation.JsonPropertyOrder;
   JsonSchemaKafka.JSON_PROPERTY_GROUP_SHARE_MAX_HEARTBEAT_INTERVAL_MS,
   JsonSchemaKafka.JSON_PROPERTY_LOG_RETENTION_BYTES,
   JsonSchemaKafka.JSON_PROPERTY_MIN_INSYNC_REPLICAS,
-  JsonSchemaKafka.JSON_PROPERTY_GROUP_BY,
   JsonSchemaKafka.JSON_PROPERTY_GROUP_SHARE_MIN_HEARTBEAT_INTERVAL_MS,
+  JsonSchemaKafka.JSON_PROPERTY_AUDIT_LOG,
   JsonSchemaKafka.JSON_PROPERTY_COMPRESSION_TYPE,
   JsonSchemaKafka.JSON_PROPERTY_GROUP_CONSUMER_MAX_HEARTBEAT_INTERVAL_MS,
   JsonSchemaKafka.JSON_PROPERTY_GROUP_SHARE_SESSION_TIMEOUT_MS,
@@ -127,9 +125,6 @@ public class JsonSchemaKafka {
   public static final String JSON_PROPERTY_SASL_OAUTHBEARER_JWKS_ENDPOINT_URL = "sasl_oauthbearer_jwks_endpoint_url";
   private String saslOauthbearerJwksEndpointUrl;
 
-  public static final String JSON_PROPERTY_INCLUDE_DENIALS = "include_denials";
-  private Boolean includeDenials = false;
-
   public static final String JSON_PROPERTY_MAX_CONNECTIONS_PER_IP = "max_connections_per_ip";
   private Integer maxConnectionsPerIp;
 
@@ -147,44 +142,6 @@ public class JsonSchemaKafka {
 
   public static final String JSON_PROPERTY_GROUP_CONSUMER_HEARTBEAT_INTERVAL_MS = "group_consumer_heartbeat_interval_ms";
   private Integer groupConsumerHeartbeatIntervalMs;
-
-  /**
-   * user_operations records individual Kafka API calls (produce, fetch, etc.). user_activity records higher-level user actions.
-   */
-  public enum RecordTypeEnum {
-    ACTIVITY("user_activity"),
-    
-    OPERATIONS("user_operations");
-
-    private String value;
-
-    RecordTypeEnum(String value) {
-      this.value = value;
-    }
-
-    @JsonValue
-    public String getValue() {
-      return value;
-    }
-
-    @Override
-    public String toString() {
-      return String.valueOf(value);
-    }
-
-    @JsonCreator
-    public static RecordTypeEnum fromValue(String value) {
-      for (RecordTypeEnum b : RecordTypeEnum.values()) {
-        if (b.value.equals(value)) {
-          return b;
-        }
-      }
-      throw new IllegalArgumentException("Unexpected value '" + value + "'");
-    }
-  }
-
-  public static final String JSON_PROPERTY_RECORD_TYPE = "record_type";
-  private RecordTypeEnum recordType = RecordTypeEnum.OPERATIONS;
 
   public static final String JSON_PROPERTY_REPLICA_FETCH_MAX_BYTES = "replica_fetch_max_bytes";
   private Integer replicaFetchMaxBytes;
@@ -241,9 +198,6 @@ public class JsonSchemaKafka {
 
   public static final String JSON_PROPERTY_GROUP_SHARE_DELIVERY_COUNT_LIMIT = "group_share_delivery_count_limit";
   private Integer groupShareDeliveryCountLimit;
-
-  public static final String JSON_PROPERTY_AGGREGATION_PERIOD_SEC = "aggregation_period_sec";
-  private Integer aggregationPeriodSec = 300;
 
   public static final String JSON_PROPERTY_CONNECTIONS_MAX_IDLE_MS = "connections_max_idle_ms";
   private Integer connectionsMaxIdleMs;
@@ -317,46 +271,11 @@ public class JsonSchemaKafka {
   public static final String JSON_PROPERTY_MIN_INSYNC_REPLICAS = "min_insync_replicas";
   private Integer minInsyncReplicas;
 
-  /**
-   * Group audit log entries by user or by user and IP address. Only valid when record_type is user_operations.
-   */
-  public enum GroupByEnum {
-    USER("user"),
-    
-    USER_AND_IP("user_and_ip");
-
-    private String value;
-
-    GroupByEnum(String value) {
-      this.value = value;
-    }
-
-    @JsonValue
-    public String getValue() {
-      return value;
-    }
-
-    @Override
-    public String toString() {
-      return String.valueOf(value);
-    }
-
-    @JsonCreator
-    public static GroupByEnum fromValue(String value) {
-      for (GroupByEnum b : GroupByEnum.values()) {
-        if (b.value.equals(value)) {
-          return b;
-        }
-      }
-      throw new IllegalArgumentException("Unexpected value '" + value + "'");
-    }
-  }
-
-  public static final String JSON_PROPERTY_GROUP_BY = "group_by";
-  private GroupByEnum groupBy = GroupByEnum.USER_AND_IP;
-
   public static final String JSON_PROPERTY_GROUP_SHARE_MIN_HEARTBEAT_INTERVAL_MS = "group_share_min_heartbeat_interval_ms";
   private Integer groupShareMinHeartbeatIntervalMs;
+
+  public static final String JSON_PROPERTY_AUDIT_LOG = "audit_log";
+  private KafkaAuditLoggingConfiguration auditLog;
 
   /**
    * Specify the final compression type for a given topic. This configuration accepts the standard compression codecs (&#39;gzip&#39;, &#39;snappy&#39;, &#39;lz4&#39;, &#39;zstd&#39;). It additionally accepts &#39;uncompressed&#39; which is equivalent to no compression; and &#39;producer&#39; which means retain the original compression codec set by the producer.
@@ -695,31 +614,6 @@ public class JsonSchemaKafka {
   }
 
 
-  public JsonSchemaKafka includeDenials(Boolean includeDenials) {
-    this.includeDenials = includeDenials;
-    return this;
-  }
-
-   /**
-   * Whether to include denied authorization attempts in the audit log.
-   * @return includeDenials
-  **/
-  @javax.annotation.Nullable
-  @JsonProperty(JSON_PROPERTY_INCLUDE_DENIALS)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public Boolean getIncludeDenials() {
-    return includeDenials;
-  }
-
-
-  @JsonProperty(JSON_PROPERTY_INCLUDE_DENIALS)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-  public void setIncludeDenials(Boolean includeDenials) {
-    this.includeDenials = includeDenials;
-  }
-
-
   public JsonSchemaKafka maxConnectionsPerIp(Integer maxConnectionsPerIp) {
     this.maxConnectionsPerIp = maxConnectionsPerIp;
     return this;
@@ -875,31 +769,6 @@ public class JsonSchemaKafka {
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
   public void setGroupConsumerHeartbeatIntervalMs(Integer groupConsumerHeartbeatIntervalMs) {
     this.groupConsumerHeartbeatIntervalMs = groupConsumerHeartbeatIntervalMs;
-  }
-
-
-  public JsonSchemaKafka recordType(RecordTypeEnum recordType) {
-    this.recordType = recordType;
-    return this;
-  }
-
-   /**
-   * user_operations records individual Kafka API calls (produce, fetch, etc.). user_activity records higher-level user actions.
-   * @return recordType
-  **/
-  @javax.annotation.Nullable
-  @JsonProperty(JSON_PROPERTY_RECORD_TYPE)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public RecordTypeEnum getRecordType() {
-    return recordType;
-  }
-
-
-  @JsonProperty(JSON_PROPERTY_RECORD_TYPE)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-  public void setRecordType(RecordTypeEnum recordType) {
-    this.recordType = recordType;
   }
 
 
@@ -1087,33 +956,6 @@ public class JsonSchemaKafka {
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
   public void setGroupShareDeliveryCountLimit(Integer groupShareDeliveryCountLimit) {
     this.groupShareDeliveryCountLimit = groupShareDeliveryCountLimit;
-  }
-
-
-  public JsonSchemaKafka aggregationPeriodSec(Integer aggregationPeriodSec) {
-    this.aggregationPeriodSec = aggregationPeriodSec;
-    return this;
-  }
-
-   /**
-   * Aggregation period in seconds over which audit log entries are batched before being emitted.
-   * minimum: 1
-   * maximum: 1800
-   * @return aggregationPeriodSec
-  **/
-  @javax.annotation.Nullable
-  @JsonProperty(JSON_PROPERTY_AGGREGATION_PERIOD_SEC)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public Integer getAggregationPeriodSec() {
-    return aggregationPeriodSec;
-  }
-
-
-  @JsonProperty(JSON_PROPERTY_AGGREGATION_PERIOD_SEC)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-  public void setAggregationPeriodSec(Integer aggregationPeriodSec) {
-    this.aggregationPeriodSec = aggregationPeriodSec;
   }
 
 
@@ -1753,31 +1595,6 @@ public class JsonSchemaKafka {
   }
 
 
-  public JsonSchemaKafka groupBy(GroupByEnum groupBy) {
-    this.groupBy = groupBy;
-    return this;
-  }
-
-   /**
-   * Group audit log entries by user or by user and IP address. Only valid when record_type is user_operations.
-   * @return groupBy
-  **/
-  @javax.annotation.Nullable
-  @JsonProperty(JSON_PROPERTY_GROUP_BY)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public GroupByEnum getGroupBy() {
-    return groupBy;
-  }
-
-
-  @JsonProperty(JSON_PROPERTY_GROUP_BY)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-  public void setGroupBy(GroupByEnum groupBy) {
-    this.groupBy = groupBy;
-  }
-
-
   public JsonSchemaKafka groupShareMinHeartbeatIntervalMs(Integer groupShareMinHeartbeatIntervalMs) {
     this.groupShareMinHeartbeatIntervalMs = groupShareMinHeartbeatIntervalMs;
     return this;
@@ -1800,6 +1617,31 @@ public class JsonSchemaKafka {
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
   public void setGroupShareMinHeartbeatIntervalMs(Integer groupShareMinHeartbeatIntervalMs) {
     this.groupShareMinHeartbeatIntervalMs = groupShareMinHeartbeatIntervalMs;
+  }
+
+
+  public JsonSchemaKafka auditLog(KafkaAuditLoggingConfiguration auditLog) {
+    this.auditLog = auditLog;
+    return this;
+  }
+
+   /**
+   * Get auditLog
+   * @return auditLog
+  **/
+  @javax.annotation.Nullable
+  @JsonProperty(JSON_PROPERTY_AUDIT_LOG)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public KafkaAuditLoggingConfiguration getAuditLog() {
+    return auditLog;
+  }
+
+
+  @JsonProperty(JSON_PROPERTY_AUDIT_LOG)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+  public void setAuditLog(KafkaAuditLoggingConfiguration auditLog) {
+    this.auditLog = auditLog;
   }
 
 
@@ -2369,14 +2211,12 @@ public class JsonSchemaKafka {
         Objects.equals(this.groupMaxSessionTimeoutMs, jsonSchemaKafka.groupMaxSessionTimeoutMs) &&
         Objects.equals(this.logFlushIntervalMessages, jsonSchemaKafka.logFlushIntervalMessages) &&
         Objects.equals(this.saslOauthbearerJwksEndpointUrl, jsonSchemaKafka.saslOauthbearerJwksEndpointUrl) &&
-        Objects.equals(this.includeDenials, jsonSchemaKafka.includeDenials) &&
         Objects.equals(this.maxConnectionsPerIp, jsonSchemaKafka.maxConnectionsPerIp) &&
         Objects.equals(this.saslOauthbearerExpectedIssuer, jsonSchemaKafka.saslOauthbearerExpectedIssuer) &&
         Objects.equals(this.logIndexSizeMaxBytes, jsonSchemaKafka.logIndexSizeMaxBytes) &&
         Objects.equals(this.autoCreateTopicsEnable, jsonSchemaKafka.autoCreateTopicsEnable) &&
         Objects.equals(this.logIndexIntervalBytes, jsonSchemaKafka.logIndexIntervalBytes) &&
         Objects.equals(this.groupConsumerHeartbeatIntervalMs, jsonSchemaKafka.groupConsumerHeartbeatIntervalMs) &&
-        Objects.equals(this.recordType, jsonSchemaKafka.recordType) &&
         Objects.equals(this.replicaFetchMaxBytes, jsonSchemaKafka.replicaFetchMaxBytes) &&
         Objects.equals(this.groupConsumerMinSessionTimeoutMs, jsonSchemaKafka.groupConsumerMinSessionTimeoutMs) &&
         Objects.equals(this.numPartitions, jsonSchemaKafka.numPartitions) &&
@@ -2384,7 +2224,6 @@ public class JsonSchemaKafka {
         Objects.equals(this.replicaFetchResponseMaxBytes, jsonSchemaKafka.replicaFetchResponseMaxBytes) &&
         Objects.equals(this.logMessageTimestampType, jsonSchemaKafka.logMessageTimestampType) &&
         Objects.equals(this.groupShareDeliveryCountLimit, jsonSchemaKafka.groupShareDeliveryCountLimit) &&
-        Objects.equals(this.aggregationPeriodSec, jsonSchemaKafka.aggregationPeriodSec) &&
         Objects.equals(this.connectionsMaxIdleMs, jsonSchemaKafka.connectionsMaxIdleMs) &&
         Objects.equals(this.logFlushIntervalMs, jsonSchemaKafka.logFlushIntervalMs) &&
         Objects.equals(this.groupConsumerSessionTimeoutMs, jsonSchemaKafka.groupConsumerSessionTimeoutMs) &&
@@ -2409,8 +2248,8 @@ public class JsonSchemaKafka {
         Objects.equals(this.groupShareMaxHeartbeatIntervalMs, jsonSchemaKafka.groupShareMaxHeartbeatIntervalMs) &&
         Objects.equals(this.logRetentionBytes, jsonSchemaKafka.logRetentionBytes) &&
         Objects.equals(this.minInsyncReplicas, jsonSchemaKafka.minInsyncReplicas) &&
-        Objects.equals(this.groupBy, jsonSchemaKafka.groupBy) &&
         Objects.equals(this.groupShareMinHeartbeatIntervalMs, jsonSchemaKafka.groupShareMinHeartbeatIntervalMs) &&
+        Objects.equals(this.auditLog, jsonSchemaKafka.auditLog) &&
         Objects.equals(this.compressionType, jsonSchemaKafka.compressionType) &&
         Objects.equals(this.groupConsumerMaxHeartbeatIntervalMs, jsonSchemaKafka.groupConsumerMaxHeartbeatIntervalMs) &&
         Objects.equals(this.groupShareSessionTimeoutMs, jsonSchemaKafka.groupShareSessionTimeoutMs) &&
@@ -2436,7 +2275,7 @@ public class JsonSchemaKafka {
 
   @Override
   public int hashCode() {
-    return Objects.hash(groupShareMaxGroups, saslOauthbearerExpectedAudience, logMessageTimestampBeforeMaxMs, logMessageTimestampAfterMaxMs, groupMaxSessionTimeoutMs, logFlushIntervalMessages, saslOauthbearerJwksEndpointUrl, includeDenials, maxConnectionsPerIp, saslOauthbearerExpectedIssuer, logIndexSizeMaxBytes, autoCreateTopicsEnable, logIndexIntervalBytes, groupConsumerHeartbeatIntervalMs, recordType, replicaFetchMaxBytes, groupConsumerMinSessionTimeoutMs, numPartitions, transactionStateLogSegmentBytes, replicaFetchResponseMaxBytes, logMessageTimestampType, groupShareDeliveryCountLimit, aggregationPeriodSec, connectionsMaxIdleMs, logFlushIntervalMs, groupConsumerSessionTimeoutMs, logPreallocate, logSegmentDeleteDelayMs, messageMaxBytes, groupSharePartitionMaxRecordLocks, groupShareMinSessionTimeoutMs, groupShareMaxSize, groupInitialRebalanceDelayMs, logLocalRetentionBytes, logRollJitterMs, transactionRemoveExpiredTransactionCleanupIntervalMs, saslOauthbearerAllowUnverifiedIssuer, transactionPartitionVerificationEnable, groupShareHeartbeatIntervalMs, groupConsumerMaxSessionTimeoutMs, defaultReplicationFactor, logRollMs, groupShareRecordLockDurationMs, producerPurgatoryPurgeIntervalRequests, groupShareMaxHeartbeatIntervalMs, logRetentionBytes, minInsyncReplicas, groupBy, groupShareMinHeartbeatIntervalMs, compressionType, groupConsumerMaxHeartbeatIntervalMs, groupShareSessionTimeoutMs, logMessageTimestampDifferenceMaxMs, logLocalRetentionMs, logMessageDownconversionEnable, saslOauthbearerSubClaimName, maxIncrementalFetchSessionCacheSlots, groupShareMaxSessionTimeoutMs, logRetentionHours, saslOauthbearerAllowUnverifiedAudience, groupCoordinatorRebalanceProtocols, groupMinSessionTimeoutMs, socketRequestMaxBytes, groupShareMaxRecordLockDurationMs, groupShareMinRecordLockDurationMs, logSegmentBytes, logCleanupAndCompaction, offsetsRetentionMinutes, logRetentionMs, groupConsumerMinHeartbeatIntervalMs);
+    return Objects.hash(groupShareMaxGroups, saslOauthbearerExpectedAudience, logMessageTimestampBeforeMaxMs, logMessageTimestampAfterMaxMs, groupMaxSessionTimeoutMs, logFlushIntervalMessages, saslOauthbearerJwksEndpointUrl, maxConnectionsPerIp, saslOauthbearerExpectedIssuer, logIndexSizeMaxBytes, autoCreateTopicsEnable, logIndexIntervalBytes, groupConsumerHeartbeatIntervalMs, replicaFetchMaxBytes, groupConsumerMinSessionTimeoutMs, numPartitions, transactionStateLogSegmentBytes, replicaFetchResponseMaxBytes, logMessageTimestampType, groupShareDeliveryCountLimit, connectionsMaxIdleMs, logFlushIntervalMs, groupConsumerSessionTimeoutMs, logPreallocate, logSegmentDeleteDelayMs, messageMaxBytes, groupSharePartitionMaxRecordLocks, groupShareMinSessionTimeoutMs, groupShareMaxSize, groupInitialRebalanceDelayMs, logLocalRetentionBytes, logRollJitterMs, transactionRemoveExpiredTransactionCleanupIntervalMs, saslOauthbearerAllowUnverifiedIssuer, transactionPartitionVerificationEnable, groupShareHeartbeatIntervalMs, groupConsumerMaxSessionTimeoutMs, defaultReplicationFactor, logRollMs, groupShareRecordLockDurationMs, producerPurgatoryPurgeIntervalRequests, groupShareMaxHeartbeatIntervalMs, logRetentionBytes, minInsyncReplicas, groupShareMinHeartbeatIntervalMs, auditLog, compressionType, groupConsumerMaxHeartbeatIntervalMs, groupShareSessionTimeoutMs, logMessageTimestampDifferenceMaxMs, logLocalRetentionMs, logMessageDownconversionEnable, saslOauthbearerSubClaimName, maxIncrementalFetchSessionCacheSlots, groupShareMaxSessionTimeoutMs, logRetentionHours, saslOauthbearerAllowUnverifiedAudience, groupCoordinatorRebalanceProtocols, groupMinSessionTimeoutMs, socketRequestMaxBytes, groupShareMaxRecordLockDurationMs, groupShareMinRecordLockDurationMs, logSegmentBytes, logCleanupAndCompaction, offsetsRetentionMinutes, logRetentionMs, groupConsumerMinHeartbeatIntervalMs);
   }
 
   @Override
@@ -2450,14 +2289,12 @@ public class JsonSchemaKafka {
     sb.append("    groupMaxSessionTimeoutMs: ").append(toIndentedString(groupMaxSessionTimeoutMs)).append("\n");
     sb.append("    logFlushIntervalMessages: ").append(toIndentedString(logFlushIntervalMessages)).append("\n");
     sb.append("    saslOauthbearerJwksEndpointUrl: ").append(toIndentedString(saslOauthbearerJwksEndpointUrl)).append("\n");
-    sb.append("    includeDenials: ").append(toIndentedString(includeDenials)).append("\n");
     sb.append("    maxConnectionsPerIp: ").append(toIndentedString(maxConnectionsPerIp)).append("\n");
     sb.append("    saslOauthbearerExpectedIssuer: ").append(toIndentedString(saslOauthbearerExpectedIssuer)).append("\n");
     sb.append("    logIndexSizeMaxBytes: ").append(toIndentedString(logIndexSizeMaxBytes)).append("\n");
     sb.append("    autoCreateTopicsEnable: ").append(toIndentedString(autoCreateTopicsEnable)).append("\n");
     sb.append("    logIndexIntervalBytes: ").append(toIndentedString(logIndexIntervalBytes)).append("\n");
     sb.append("    groupConsumerHeartbeatIntervalMs: ").append(toIndentedString(groupConsumerHeartbeatIntervalMs)).append("\n");
-    sb.append("    recordType: ").append(toIndentedString(recordType)).append("\n");
     sb.append("    replicaFetchMaxBytes: ").append(toIndentedString(replicaFetchMaxBytes)).append("\n");
     sb.append("    groupConsumerMinSessionTimeoutMs: ").append(toIndentedString(groupConsumerMinSessionTimeoutMs)).append("\n");
     sb.append("    numPartitions: ").append(toIndentedString(numPartitions)).append("\n");
@@ -2465,7 +2302,6 @@ public class JsonSchemaKafka {
     sb.append("    replicaFetchResponseMaxBytes: ").append(toIndentedString(replicaFetchResponseMaxBytes)).append("\n");
     sb.append("    logMessageTimestampType: ").append(toIndentedString(logMessageTimestampType)).append("\n");
     sb.append("    groupShareDeliveryCountLimit: ").append(toIndentedString(groupShareDeliveryCountLimit)).append("\n");
-    sb.append("    aggregationPeriodSec: ").append(toIndentedString(aggregationPeriodSec)).append("\n");
     sb.append("    connectionsMaxIdleMs: ").append(toIndentedString(connectionsMaxIdleMs)).append("\n");
     sb.append("    logFlushIntervalMs: ").append(toIndentedString(logFlushIntervalMs)).append("\n");
     sb.append("    groupConsumerSessionTimeoutMs: ").append(toIndentedString(groupConsumerSessionTimeoutMs)).append("\n");
@@ -2490,8 +2326,8 @@ public class JsonSchemaKafka {
     sb.append("    groupShareMaxHeartbeatIntervalMs: ").append(toIndentedString(groupShareMaxHeartbeatIntervalMs)).append("\n");
     sb.append("    logRetentionBytes: ").append(toIndentedString(logRetentionBytes)).append("\n");
     sb.append("    minInsyncReplicas: ").append(toIndentedString(minInsyncReplicas)).append("\n");
-    sb.append("    groupBy: ").append(toIndentedString(groupBy)).append("\n");
     sb.append("    groupShareMinHeartbeatIntervalMs: ").append(toIndentedString(groupShareMinHeartbeatIntervalMs)).append("\n");
+    sb.append("    auditLog: ").append(toIndentedString(auditLog)).append("\n");
     sb.append("    compressionType: ").append(toIndentedString(compressionType)).append("\n");
     sb.append("    groupConsumerMaxHeartbeatIntervalMs: ").append(toIndentedString(groupConsumerMaxHeartbeatIntervalMs)).append("\n");
     sb.append("    groupShareSessionTimeoutMs: ").append(toIndentedString(groupShareSessionTimeoutMs)).append("\n");
@@ -2595,11 +2431,6 @@ public class JsonSchemaKafka {
       joiner.add(String.format("%ssasl_oauthbearer_jwks_endpoint_url%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getSaslOauthbearerJwksEndpointUrl()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
     }
 
-    // add `include_denials` to the URL query string
-    if (getIncludeDenials() != null) {
-      joiner.add(String.format("%sinclude_denials%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getIncludeDenials()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
-    }
-
     // add `max_connections_per_ip` to the URL query string
     if (getMaxConnectionsPerIp() != null) {
       joiner.add(String.format("%smax_connections_per_ip%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getMaxConnectionsPerIp()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
@@ -2628,11 +2459,6 @@ public class JsonSchemaKafka {
     // add `group_consumer_heartbeat_interval_ms` to the URL query string
     if (getGroupConsumerHeartbeatIntervalMs() != null) {
       joiner.add(String.format("%sgroup_consumer_heartbeat_interval_ms%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getGroupConsumerHeartbeatIntervalMs()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
-    }
-
-    // add `record_type` to the URL query string
-    if (getRecordType() != null) {
-      joiner.add(String.format("%srecord_type%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getRecordType()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
     }
 
     // add `replica_fetch_max_bytes` to the URL query string
@@ -2668,11 +2494,6 @@ public class JsonSchemaKafka {
     // add `group_share_delivery_count_limit` to the URL query string
     if (getGroupShareDeliveryCountLimit() != null) {
       joiner.add(String.format("%sgroup_share_delivery_count_limit%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getGroupShareDeliveryCountLimit()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
-    }
-
-    // add `aggregation_period_sec` to the URL query string
-    if (getAggregationPeriodSec() != null) {
-      joiner.add(String.format("%saggregation_period_sec%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getAggregationPeriodSec()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
     }
 
     // add `connections_max_idle_ms` to the URL query string
@@ -2795,14 +2616,14 @@ public class JsonSchemaKafka {
       joiner.add(String.format("%smin_insync_replicas%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getMinInsyncReplicas()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
     }
 
-    // add `group_by` to the URL query string
-    if (getGroupBy() != null) {
-      joiner.add(String.format("%sgroup_by%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getGroupBy()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
-    }
-
     // add `group_share_min_heartbeat_interval_ms` to the URL query string
     if (getGroupShareMinHeartbeatIntervalMs() != null) {
       joiner.add(String.format("%sgroup_share_min_heartbeat_interval_ms%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getGroupShareMinHeartbeatIntervalMs()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
+    }
+
+    // add `audit_log` to the URL query string
+    if (getAuditLog() != null) {
+      joiner.add(getAuditLog().toUrlQueryString(prefix + "audit_log" + suffix));
     }
 
     // add `compression_type` to the URL query string

@@ -14,6 +14,7 @@
 package com.exoscale.sdk.model;
 
 import com.exoscale.sdk.model.ConfigureLogCleanerForTopicCompaction;
+import com.exoscale.sdk.model.KafkaAuditLoggingConfiguration;
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import com.fasterxml.jackson.annotation.JsonCreator;
@@ -95,14 +96,6 @@ public class JsonSchemaKafkaTest {
     }
 
     /**
-     * Test the property 'includeDenials'
-     */
-    @Test
-    public void includeDenialsTest() {
-        // TODO: test includeDenials
-    }
-
-    /**
      * Test the property 'maxConnectionsPerIp'
      */
     @Test
@@ -148,14 +141,6 @@ public class JsonSchemaKafkaTest {
     @Test
     public void groupConsumerHeartbeatIntervalMsTest() {
         // TODO: test groupConsumerHeartbeatIntervalMs
-    }
-
-    /**
-     * Test the property 'recordType'
-     */
-    @Test
-    public void recordTypeTest() {
-        // TODO: test recordType
     }
 
     /**
@@ -212,14 +197,6 @@ public class JsonSchemaKafkaTest {
     @Test
     public void groupShareDeliveryCountLimitTest() {
         // TODO: test groupShareDeliveryCountLimit
-    }
-
-    /**
-     * Test the property 'aggregationPeriodSec'
-     */
-    @Test
-    public void aggregationPeriodSecTest() {
-        // TODO: test aggregationPeriodSec
     }
 
     /**
@@ -415,19 +392,19 @@ public class JsonSchemaKafkaTest {
     }
 
     /**
-     * Test the property 'groupBy'
-     */
-    @Test
-    public void groupByTest() {
-        // TODO: test groupBy
-    }
-
-    /**
      * Test the property 'groupShareMinHeartbeatIntervalMs'
      */
     @Test
     public void groupShareMinHeartbeatIntervalMsTest() {
         // TODO: test groupShareMinHeartbeatIntervalMs
+    }
+
+    /**
+     * Test the property 'auditLog'
+     */
+    @Test
+    public void auditLogTest() {
+        // TODO: test auditLog
     }
 
     /**

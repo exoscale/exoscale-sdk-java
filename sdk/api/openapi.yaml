@@ -14132,7 +14132,6 @@ components:
         replica_fetch_max_bytes: 11685323
         log_message_timestamp_type: CreateTime
         group_share_partition_max_record_locks: 2000
-        include_denials: false
         log_retention_bytes: 2147483647
         group_share_max_session_timeout_ms: 60000
         producer_purgatory_purge_interval_requests: 9369
@@ -14151,7 +14150,6 @@ components:
           log_cleaner_min_cleanable_ratio: 0.5
           log_cleaner_min_compaction_lag_ms: 2147483647
         log_retention_ms: 2147483647
-        group_by: user
         num_partitions: 149
         socket_request_max_bytes: 81355561
         log_roll_jitter_ms: 2147483647
@@ -14174,13 +14172,16 @@ components:
         group_consumer_heartbeat_interval_ms: 5000
         min_insync_replicas: 1
         transaction_partition_verification_enable: true
-        aggregation_period_sec: 300
+        audit_log:
+          include_denials: false
+          aggregation_period_sec: 300
+          group_by: user
+          record_type: user_operations
         group_coordinator_rebalance_protocols: "classic,consumer,streams"
         group_share_max_heartbeat_interval_ms: 15000
         group_share_min_record_lock_duration_ms: 15000
         sasl_oauthbearer_allow_unverified_audience: true
         group_share_max_groups: 2
-        record_type: user_operations
         log_message_timestamp_after_max_ms: 2147483647
         default_replication_factor: 5
         group_initial_rebalance_delay_ms: 3000
@@ -14246,13 +14247,6 @@ components:
           maxLength: 2048
           title: sasl.oauthbearer.jwks.endpoint.url
           type: string
-        include_denials:
-          default: false
-          description: Whether to include denied authorization attempts in the audit
-            log.
-          example: false
-          title: Include log denials
-          type: boolean
         max_connections_per_ip:
           description: The maximum number of connections allowed from each ip address
             (defaults to 2147483647).
@@ -14296,16 +14290,6 @@ components:
           minimum: 500
           title: group.consumer.heartbeat.interval.ms
           type: integer
-        record_type:
-          default: user_operations
-          description: "user_operations records individual Kafka API calls (produce,\
-            \ fetch, etc.). user_activity records higher-level user actions."
-          enum:
-          - user_activity
-          - user_operations
-          example: user_operations
-          title: Audit log type
-          type: string
         replica_fetch_max_bytes:
           description: "The number of bytes of messages to attempt to fetch for each\
             \ partition (defaults to 1048576). This is not an absolute maximum, if\
@@ -14364,15 +14348,6 @@ components:
           maximum: 10
           minimum: 2
           title: group.share.delivery.count.limit
-          type: integer
-        aggregation_period_sec:
-          default: 300
-          description: Aggregation period in seconds over which audit log entries
-            are batched before being emitted.
-          example: 300
-          maximum: 1800
-          minimum: 1
-          title: Aggregation period in seconds
           type: integer
         connections_max_idle_ms:
           description: "Idle connections timeout: the server socket processor threads\
@@ -14553,21 +14528,13 @@ components:
           minimum: 1
           title: min.insync.replicas
           type: integer
-        group_by:
-          default: user_and_ip
-          description: Group audit log entries by user or by user and IP address.
-            Only valid when record_type is user_operations.
-          enum:
-          - user
-          - user_and_ip
-          example: user
-          title: Group by
-          type: string
         group_share_min_heartbeat_interval_ms:
           description: The minimum heartbeat interval allowed for share group members.
           example: 5000
           title: group.share.min.heartbeat.interval.ms
           type: integer
+        audit_log:
+          $ref: '#/components/schemas/Kafka_audit_logging_configuration'
         compression_type:
           description: "Specify the final compression type for a given topic. This\
             \ configuration accepts the standard compression codecs ('gzip', 'snappy',\
@@ -16915,7 +16882,6 @@ components:
           replica_fetch_max_bytes: 11685323
           log_message_timestamp_type: CreateTime
           group_share_partition_max_record_locks: 2000
-          include_denials: false
           log_retention_bytes: 2147483647
           group_share_max_session_timeout_ms: 60000
           producer_purgatory_purge_interval_requests: 9369
@@ -16934,7 +16900,6 @@ components:
             log_cleaner_min_cleanable_ratio: 0.5
             log_cleaner_min_compaction_lag_ms: 2147483647
           log_retention_ms: 2147483647
-          group_by: user
           num_partitions: 149
           socket_request_max_bytes: 81355561
           log_roll_jitter_ms: 2147483647
@@ -16957,13 +16922,16 @@ components:
           group_consumer_heartbeat_interval_ms: 5000
           min_insync_replicas: 1
           transaction_partition_verification_enable: true
-          aggregation_period_sec: 300
+          audit_log:
+            include_denials: false
+            aggregation_period_sec: 300
+            group_by: user
+            record_type: user_operations
           group_coordinator_rebalance_protocols: "classic,consumer,streams"
           group_share_max_heartbeat_interval_ms: 15000
           group_share_min_record_lock_duration_ms: 15000
           sasl_oauthbearer_allow_unverified_audience: true
           group_share_max_groups: 2
-          record_type: user_operations
           log_message_timestamp_after_max_ms: 2147483647
           default_replication_factor: 5
           group_initial_rebalance_delay_ms: 3000
@@ -35344,6 +35312,55 @@ components:
           title: Whether to align the query range boundaries with the step.
           type: boolean
       title: ThanosQueryFrontendUserConfig
+      type: object
+    Kafka_audit_logging_configuration:
+      additionalProperties: false
+      description: "Enable Kafka audit logging by providing this object. Removing\
+        \ it disables the feature. Enabling, updating, or disabling audit logging\
+        \ causes a rolling restart of all Kafka brokers."
+      example:
+        include_denials: false
+        aggregation_period_sec: 300
+        group_by: user
+        record_type: user_operations
+      properties:
+        record_type:
+          default: user_operations
+          description: "user_operations records individual Kafka API calls (produce,\
+            \ fetch, etc.). user_activity records higher-level user actions."
+          enum:
+          - user_activity
+          - user_operations
+          example: user_operations
+          title: Audit log type
+          type: string
+        aggregation_period_sec:
+          default: 300
+          description: Aggregation period in seconds over which audit log entries
+            are batched before being emitted.
+          example: 300
+          maximum: 1800
+          minimum: 1
+          title: Aggregation period in seconds
+          type: integer
+        include_denials:
+          default: false
+          description: Whether to include denied authorization attempts in the audit
+            log.
+          example: false
+          title: Include log denials
+          type: boolean
+        group_by:
+          default: user_and_ip
+          description: Group audit log entries by user or by user and IP address.
+            Only valid when record_type is user_operations.
+          enum:
+          - user
+          - user_and_ip
+          example: user
+          title: Group by
+          type: string
+      title: Kafka audit logging configuration
       type: object
     Configure_log_cleaner_for_topic_compaction:
       example:

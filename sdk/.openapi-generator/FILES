@@ -367,6 +367,7 @@ docs/JsonSchemaSchemaRegistry.md
 docs/JsonSchemaThanos.md
 docs/JsonSchemaTimescaledb.md
 docs/JsonSchemaValkey.md
+docs/KafkaAuditLoggingConfiguration.md
 docs/KeyMaterial.md
 docs/KeyRotationConfig.md
 docs/KeyStoreHealth.md
@@ -980,6 +981,7 @@ src/main/java/com/exoscale/sdk/model/JsonSchemaSchemaRegistry.java
 src/main/java/com/exoscale/sdk/model/JsonSchemaThanos.java
 src/main/java/com/exoscale/sdk/model/JsonSchemaTimescaledb.java
 src/main/java/com/exoscale/sdk/model/JsonSchemaValkey.java
+src/main/java/com/exoscale/sdk/model/KafkaAuditLoggingConfiguration.java
 src/main/java/com/exoscale/sdk/model/KeyMaterial.java
 src/main/java/com/exoscale/sdk/model/KeyRotationConfig.java
 src/main/java/com/exoscale/sdk/model/KeyStoreHealth.java
