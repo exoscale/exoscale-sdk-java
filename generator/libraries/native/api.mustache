@@ -246,9 +246,36 @@ public class {{classname}} {
     {{^asyncNative}}
     HttpRequest.Builder localVarRequestBuilder = {{operationId}}RequestBuilder({{#allParams}}{{paramName}}{{^-last}}, {{/-last}}{{/allParams}});
     try {
+      {{#vendorExtensions.x-skip-auth}}
+      // This operation is also available without credentials (it is marked with an
+      // empty security requirement in the OpenAPI spec). When the API rejects the
+      // credentials (HTTP 401 or 403), retry the request once without the
+      // Authorization header.
+      HttpRequest request = localVarRequestBuilder.build();
+      HttpResponse<InputStream> localVarResponse = memberVarHttpClient.send(
+          request,
+          HttpResponse.BodyHandlers.ofInputStream());
+      if (localVarResponse.statusCode() == 401 || localVarResponse.statusCode() == 403) {
+        localVarResponse.body().close();
+        HttpRequest.Builder unsignedRequestBuilder = HttpRequest.newBuilder()
+            .uri(request.uri())
+            .method(request.method(), request.bodyPublisher().orElseGet(HttpRequest.BodyPublishers::noBody));
+        request.headers().map().forEach((name, values) -> {
+          if (!"Authorization".equalsIgnoreCase(name)) {
+            values.forEach(value -> unsignedRequestBuilder.header(name, value));
+          }
+        });
+        request.timeout().ifPresent(unsignedRequestBuilder::timeout);
+        localVarResponse = memberVarHttpClient.send(
+            unsignedRequestBuilder.build(),
+            HttpResponse.BodyHandlers.ofInputStream());
+      }
+      {{/vendorExtensions.x-skip-auth}}
+      {{^vendorExtensions.x-skip-auth}}
       HttpResponse<InputStream> localVarResponse = memberVarHttpClient.send(
           localVarRequestBuilder.build(),
           HttpResponse.BodyHandlers.ofInputStream());
+      {{/vendorExtensions.x-skip-auth}}
       if (memberVarResponseInterceptor != null) {
         memberVarResponseInterceptor.accept(localVarResponse);
       }
@@ -365,18 +392,12 @@ public class {{classname}} {
           }
   {{/bodyParam}}
 
-
-      // Operations tagged x-skip-auth return public data but the server enforces IAM
-      // role policies on authenticated requests. Restricted keys (e.g. DBaaS-only) get 403.
-      // Skip signing so those requests are always sent without credentials.
-      {{^vendorExtensions.x-skip-auth}}
       try{
       authorizationValue = credentials.generateSignature("{{httpMethod}}", "/v2"+localVarPath , requestBody != null ? requestBody : "");
       } catch (Exception e) {
       throw new ApiException(500, "Failed to generate signature: " + e.getMessage());
       }
       localVarRequestBuilder.header("Authorization", authorizationValue);
-      {{/vendorExtensions.x-skip-auth}}
     {{#hasQueryParams}}
     List<Pair> localVarQueryParams = new ArrayList<>();
     StringJoiner localVarQueryStringJoiner = new StringJoiner("&");
