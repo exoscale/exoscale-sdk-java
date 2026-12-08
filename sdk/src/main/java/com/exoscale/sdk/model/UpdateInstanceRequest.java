@@ -67,7 +67,7 @@ public class UpdateInstanceRequest {
   }
 
    /**
-   * Instance name
+   * Instance name, used as the hostname (RFC 1123)
    * @return name
   **/
   @javax.annotation.Nullable

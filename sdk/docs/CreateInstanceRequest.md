@@ -13,7 +13,7 @@
 |**labels** | **Map&lt;String, String&gt;** |  |  [optional] |
 |**autoStart** | **Boolean** | Start Instance on creation (default: true) |  [optional] |
 |**securityGroups** | [**Set&lt;SecurityGroupRef&gt;**](SecurityGroupRef.md) | Instance Security Groups |  [optional] |
-|**name** | **String** | Instance name |  [optional] |
+|**name** | **String** | Instance name, used as the hostname (RFC 1123) |  [optional] |
 |**instanceType** | [**InstanceTypeRef**](InstanceTypeRef.md) |  |  |
 |**template** | [**TemplateRef**](TemplateRef.md) |  |  |
 |**securebootEnabled** | **Boolean** | Enable secure boot |  [optional] |
