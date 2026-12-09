@@ -7,7 +7,7 @@ Java SDK for interacting with Exoscale Cloud Services.
 
 - API version: 2.0.0
 
-- Build date: 2026-12-09T07:11:59.705119624Z[Etc/UTC]
+- Build date: 2026-12-09T09:01:46.160586548+01:00[Europe/Berlin]
 
 
 
@@ -32,7 +32,7 @@ Maven users can simply add the below dependency to their `pom.xml` :
 <dependency>
     <groupId>com.exoscale.sdk</groupId>
     <artifactId>sdk</artifactId>
-    <version>0.0.5-SNAPSHOT-bdfa5c3</version>
+    <version>0.0.5-SNAPSHOT-23db0d5dd1</version>
 </dependency>
 ```
 
@@ -42,7 +42,7 @@ Gradle users can add to their `build.gradle` file, and then specify the dependen
 ```groovy
 
 dependencies {
-  implementation 'com.exoscale.sdk:sdk:0.0.5-SNAPSHOT-bdfa5c3'
+  implementation 'com.exoscale.sdk:sdk:0.0.5-SNAPSHOT-23db0d5dd1'
 }
 ```
 

@@ -2472,6 +2472,7 @@ paths:
       summary: List Compute instance Types
       tags:
       - exoscale
+      x-skip-auth: true
       x-accepts: application/json
   /ai/deployment:
     get:
@@ -9286,6 +9287,7 @@ paths:
       summary: List Templates
       tags:
       - exoscale
+      x-skip-auth: true
       x-accepts: application/json
     post:
       description: ""
