@@ -1529,7 +1529,7 @@ public class ExoscaleApi {
     return localVarRequestBuilder;
   }
   /**
-   * [BETA] Connect Key Store
+   * Connect Key Store
    * Connects an External Key Store once its customer-managed XKS proxy passes a health check, then resumes periodic proxy health checks and lets keys backed by this store be used for cryptographic operations.
    * @param id  (required)
    * @return SuccessResponse
@@ -1541,7 +1541,7 @@ public class ExoscaleApi {
   }
 
   /**
-   * [BETA] Connect Key Store
+   * Connect Key Store
    * Connects an External Key Store once its customer-managed XKS proxy passes a health check, then resumes periodic proxy health checks and lets keys backed by this store be used for cryptographic operations.
    * @param id  (required)
    * @return ApiResponse&lt;SuccessResponse&gt;
@@ -5514,7 +5514,7 @@ public class ExoscaleApi {
     return localVarRequestBuilder;
   }
   /**
-   * [BETA] Create Key Store
+   * Create Key Store
    * Create an External Key Store after validating the configured customer-managed XKS proxy.
    * @param createKeyStoreRequest  (required)
    * @return ListKeyStoresResponseEntry
@@ -5526,7 +5526,7 @@ public class ExoscaleApi {
   }
 
   /**
-   * [BETA] Create Key Store
+   * Create Key Store
    * Create an External Key Store after validating the configured customer-managed XKS proxy.
    * @param createKeyStoreRequest  (required)
    * @return ApiResponse&lt;ListKeyStoresResponseEntry&gt;
@@ -10125,7 +10125,7 @@ public class ExoscaleApi {
     return localVarRequestBuilder;
   }
   /**
-   * [BETA] Delete Key Store
+   * Delete Key Store
    * Deletes an External Key Store when no KMS keys reference it.
    * @param id  (required)
    * @return SuccessResponse
@@ -10137,7 +10137,7 @@ public class ExoscaleApi {
   }
 
   /**
-   * [BETA] Delete Key Store
+   * Delete Key Store
    * Deletes an External Key Store when no KMS keys reference it.
    * @param id  (required)
    * @return ApiResponse&lt;SuccessResponse&gt;
@@ -12453,7 +12453,7 @@ public class ExoscaleApi {
     return localVarRequestBuilder;
   }
   /**
-   * [BETA] Disconnect Key Store
+   * Disconnect Key Store
    * Disconnects an External Key Store and suspends periodic proxy health checks; keys backed by this store remain intact but cannot be used for cryptographic operations until it is reconnected.
    * @param id  (required)
    * @return SuccessResponse
@@ -12465,7 +12465,7 @@ public class ExoscaleApi {
   }
 
   /**
-   * [BETA] Disconnect Key Store
+   * Disconnect Key Store
    * Disconnects an External Key Store and suspends periodic proxy health checks; keys backed by this store remain intact but cannot be used for cryptographic operations until it is reconnected.
    * @param id  (required)
    * @return ApiResponse&lt;SuccessResponse&gt;
@@ -18510,7 +18510,7 @@ public class ExoscaleApi {
     return localVarRequestBuilder;
   }
   /**
-   * [BETA] Get Key Store
+   * Get Key Store
    * Fetch an External Key Store including its latest XKS health observation when available.
    * @param id  (required)
    * @return GetKeyStoreResponse
@@ -18522,7 +18522,7 @@ public class ExoscaleApi {
   }
 
   /**
-   * [BETA] Get Key Store
+   * Get Key Store
    * Fetch an External Key Store including its latest XKS health observation when available.
    * @param id  (required)
    * @return ApiResponse&lt;GetKeyStoreResponse&gt;
@@ -22983,7 +22983,7 @@ public class ExoscaleApi {
     return localVarRequestBuilder;
   }
   /**
-   * [BETA] List Key Stores
+   * List Key Stores
    * Lists all key stores configured for an organization.
    * @return ListKeyStoresResponse
    * @throws ApiException if fails to make API call
@@ -22994,7 +22994,7 @@ public class ExoscaleApi {
   }
 
   /**
-   * [BETA] List Key Stores
+   * List Key Stores
    * Lists all key stores configured for an organization.
    * @return ApiResponse&lt;ListKeyStoresResponse&gt;
    * @throws ApiException if fails to make API call
@@ -33460,7 +33460,7 @@ public class ExoscaleApi {
     return localVarRequestBuilder;
   }
   /**
-   * [BETA] Update Key Store
+   * Update Key Store
    * Updates an External Key Store with a new description, endpoint, or credentials.
    * @param id  (required)
    * @param updateKeyStoreRequest  (required)
@@ -33473,7 +33473,7 @@ public class ExoscaleApi {
   }
 
   /**
-   * [BETA] Update Key Store
+   * Update Key Store
    * Updates an External Key Store with a new description, endpoint, or credentials.
    * @param id  (required)
    * @param updateKeyStoreRequest  (required)

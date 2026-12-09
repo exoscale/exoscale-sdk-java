@@ -24,6 +24,8 @@ servers:
       - bg-sof-1
       - hr-zag-1
       - es-mad-1
+security:
+- exoscale-auth: []
 tags:
 - description: IAM roles lets you define logical sets of policies to grant to users
     and API keys.
@@ -984,7 +986,7 @@ paths:
             Not Found: The request was rejected because no key store with the given id exists in the organization.
 
             Bad Request: The request was rejected because of an invalid path parameter.
-      summary: "[BETA] Disconnect Key Store"
+      summary: Disconnect Key Store
       tags:
       - exoscale
       x-accepts: application/json
@@ -2209,6 +2211,7 @@ paths:
               schema:
                 $ref: '#/components/schemas/list_zones_200_response'
           description: "200"
+      security: []
       summary: List Zones
       tags:
       - exoscale
@@ -2465,6 +2468,7 @@ paths:
               schema:
                 $ref: '#/components/schemas/list_instance_types_200_response'
           description: "200"
+      security: []
       summary: List Compute instance Types
       tags:
       - exoscale
@@ -3226,10 +3230,12 @@ paths:
 
             Not Found: The request was rejected because no key store with the given id exists in the organization.
 
+            Key Store Proxy Request Failed: The request was rejected because the customer-managed XKS proxy failed its health check, or reported every external key manager as unavailable.
+
             Bad Request: The request was rejected because of an invalid path parameter.
 
             Conflict: The request was rejected because the key store was concurrently modified. Retry with the latest state.
-      summary: "[BETA] Update Key Store"
+      summary: Update Key Store
       tags:
       - exoscale
       x-content-type: application/json
@@ -4610,7 +4616,7 @@ paths:
             Errors
 
             Bad Request: The request was rejected because of an invalid path parameter.
-      summary: "[BETA] List Key Stores"
+      summary: List Key Stores
       tags:
       - exoscale
       x-accepts: application/json
@@ -4642,10 +4648,10 @@ paths:
 
             Name Conflict: The request was rejected because a key store with the same name already exists in the organization.
 
-            Key Store Proxy Unhealthy: The request was rejected because the customer-managed XKS proxy failed its health check.
+            Key Store Proxy Request Failed: The request was rejected because the customer-managed XKS proxy failed its health check, or reported every external key manager as unavailable.
 
             Bad Request: The request was rejected because of an invalid request body, path parameter, proxy endpoint, or proxy credentials.
-      summary: "[BETA] Create Key Store"
+      summary: Create Key Store
       tags:
       - exoscale
       x-content-type: application/json
@@ -5461,10 +5467,10 @@ paths:
 
             Not Found: The request was rejected because no key store with the given id exists in the organization.
 
-            Key Store Proxy Unhealthy: The request was rejected because the customer-managed XKS proxy failed its health check.
+            Key Store Proxy Request Failed: The request was rejected because the customer-managed XKS proxy failed its health check, or reported every external key manager as unavailable.
 
             Bad Request: The request was rejected because of an invalid path parameter.
-      summary: "[BETA] Connect Key Store"
+      summary: Connect Key Store
       tags:
       - exoscale
       x-accepts: application/json
@@ -5944,7 +5950,7 @@ paths:
             Key Store Is Referenced: The request was rejected because one or more KMS keys reference the key store.
 
             Bad Request: The request was rejected because of an invalid path parameter.
-      summary: "[BETA] Delete Key Store"
+      summary: Delete Key Store
       tags:
       - exoscale
       x-accepts: application/json
@@ -5979,7 +5985,7 @@ paths:
             Not Found: The request was rejected because no key store with the given id exists in the organization.
 
             Bad Request: The request was rejected because of an invalid path parameter.
-      summary: "[BETA] Get Key Store"
+      summary: Get Key Store
       tags:
       - exoscale
       x-accepts: application/json
@@ -6233,11 +6239,11 @@ paths:
 
             Invalid Ciphertext: The request was rejected because the ciphertext is malformed, was not produced by the specified KMS Key, or could not be authenticated (for example, because of a mismatched encryption context).
 
-            [BETA] Key Store Not Found: The request was rejected because the external key store of the specified KMS Key could not be found.
+            Key Store Not Found: The request was rejected because the external key store of the specified KMS Key could not be found.
 
-            [BETA] Key Store Disconnected: The request was rejected because the external key store of the specified KMS Key is disconnected.
+            Key Store Disconnected: The request was rejected because the external key store of the specified KMS Key is disconnected.
 
-            [BETA] Key Store Proxy Request Failed: The request was rejected because the request to the external key store proxy failed.
+            Key Store Proxy Request Failed: The request was rejected because the request to the external key store proxy failed.
       summary: Decrypt
       tags:
       - exoscale
@@ -7596,11 +7602,11 @@ paths:
 
             Invalid Algorithm: The request was rejected because the specified encryption algorithm does not match the key's cryptographic profile.
 
-            [BETA] Key Store Not Found: The request was rejected because the external key store of the specified KMS Key could not be found.
+            Key Store Not Found: The request was rejected because the external key store of the specified KMS Key could not be found.
 
-            [BETA] Key Store Disconnected: The request was rejected because the external key store of the specified KMS Key is disconnected.
+            Key Store Disconnected: The request was rejected because the external key store of the specified KMS Key is disconnected.
 
-            [BETA] Key Store Proxy Request Failed: The request was rejected because the request to the external key store proxy failed.
+            Key Store Proxy Request Failed: The request was rejected because the request to the external key store proxy failed.
       summary: Encrypt
       tags:
       - exoscale
@@ -8855,13 +8861,13 @@ paths:
 
             Name Conflict: The request was rejected because a key with the same name already exists in the target zone.
 
-            [BETA] Key Store Not Found: The request was rejected because the specified external key store could not be found.
+            Key Store Not Found: The request was rejected because the specified external key store could not be found.
 
-            [BETA] Key Store Disconnected: The request was rejected because the specified external key store is disconnected.
+            Key Store Disconnected: The request was rejected because the specified external key store is disconnected.
 
-            [BETA] Key Store Proxy Request Failed: The request was rejected because the request to the external key store proxy failed, or because the external key is not enabled or does not support encrypt and decrypt.
+            Key Store Proxy Request Failed: The request was rejected because the request to the external key store proxy failed, or because the external key is not enabled or does not support encrypt and decrypt.
 
-            [BETA] Key Store State Changed: The request was rejected because the external key store was modified concurrently while the key was being created. The request can be retried.
+            Key Store State Changed: The request was rejected because the external key store was modified concurrently while the key was being created. The request can be retried.
 
             Bad Request: The request was rejected because of an invalid request body or path parameter.
       summary: Create KMS Key
@@ -9276,6 +9282,7 @@ paths:
               schema:
                 $ref: '#/components/schemas/list_templates_200_response'
           description: "200"
+      security: []
       summary: List Templates
       tags:
       - exoscale
@@ -9982,11 +9989,11 @@ paths:
 
             Invalid Ciphertext: The request was rejected because the source ciphertext is malformed, was not produced by the source KMS Key, or could not be authenticated (for example, because of a mismatched encryption context).
 
-            [BETA] Key Store Not Found: The request was rejected because the external key store of the source or destination KMS Key could not be found.
+            Key Store Not Found: The request was rejected because the external key store of the source or destination KMS Key could not be found.
 
-            [BETA] Key Store Disconnected: The request was rejected because the external key store of the source or destination KMS Key is disconnected.
+            Key Store Disconnected: The request was rejected because the external key store of the source or destination KMS Key is disconnected.
 
-            [BETA] Key Store Proxy Request Failed: The request was rejected because the request to the external key store proxy failed.
+            Key Store Proxy Request Failed: The request was rejected because the request to the external key store proxy failed.
 
             Bad Request: The request was rejected because of an invalid request body or path parameter.
       summary: Re-encrypt
@@ -11099,11 +11106,11 @@ paths:
 
             Invalid Usage: The request was rejected because the operation is only allowed on symmetric keys with usage "encrypt-decrypt".
 
-            [BETA] Key Store Not Found: The request was rejected because the external key store of the specified KMS Key could not be found.
+            Key Store Not Found: The request was rejected because the external key store of the specified KMS Key could not be found.
 
-            [BETA] Key Store Disconnected: The request was rejected because the external key store of the specified KMS Key is disconnected.
+            Key Store Disconnected: The request was rejected because the external key store of the specified KMS Key is disconnected.
 
-            [BETA] Key Store Proxy Request Failed: The request was rejected because the request to the external key store proxy failed.
+            Key Store Proxy Request Failed: The request was rejected because the request to the external key store proxy failed.
       summary: Generate Data Encryption Key
       tags:
       - exoscale
@@ -16032,6 +16039,7 @@ components:
       type: string
     dbaas-pg-target-versions:
       enum:
+      - "19"
       - "17"
       - "15"
       - "18"
@@ -18244,17 +18252,17 @@ components:
       - plaintext
       type: object
     xks-proxy-error-detail:
-      description: "[BETA] Error reported by the customer-managed XKS proxy of an\
-        \ external key store."
+      description: Error reported by the customer-managed XKS proxy of an external
+        key store.
       example:
         error-name: error-name
         error-message: error-message
       properties:
         error-name:
-          description: "[BETA] XKS proxy `errorName` from a valid proxy error envelope."
+          description: XKS proxy `errorName` from a valid proxy error envelope.
           type: string
         error-message:
-          description: "[BETA] Optional bounded XKS proxy `errorMessage`."
+          description: Optional bounded XKS proxy `errorMessage`.
           type: string
       required:
       - error-name
@@ -18711,21 +18719,21 @@ components:
       - sasl
       type: string
     xks-key:
-      description: "[BETA] External key store reference of a KMS Key with source `external-key-store`."
+      description: External key store reference of a KMS Key with source `external-key-store`.
       example:
         xks-id: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
         external-key-id: external-key-id
       properties:
         external-key-id:
-          description: "[BETA] The identifier of the key as known to the external\
-            \ key store, used to reference the key material outside of Exoscale."
+          description: "The identifier of the key as known to the external key store,\
+            \ used to reference the key material outside of Exoscale."
           maxLength: 128
           minLength: 1
           pattern: "^[a-zA-Z0-9_.-]+$"
           type: string
         xks-id:
-          description: "[BETA] The Exoscale-generated id of the external key store\
-            \ resource that this key is associated with."
+          description: The Exoscale-generated id of the external key store resource
+            that this key is associated with.
           format: uuid
           type: string
       required:
@@ -19569,8 +19577,11 @@ components:
           - RSAES_OAEP_SHA_256
           type: string
         plaintext:
-          description: The Base64-encoded plaintext data you wish to encrypt.
+          description: The Base64-encoded plaintext data you wish to encrypt (1-4096
+            decoded bytes).
           format: byte
+          maxLength: 5464
+          minLength: 1
           type: string
       required:
       - plaintext
@@ -21044,7 +21055,7 @@ components:
         source:
           default: exoscale-kms
           description: "Indicates the source of the key material, either generated\
-            \ and held within Exoscale KMS, or backed by an external key store ([BETA])."
+            \ and held within Exoscale KMS, or backed by an external key store."
           enum:
           - exoscale-kms
           - external-key-store
@@ -22374,7 +22385,7 @@ components:
           type: boolean
         source:
           description: "Indicates the source of the key material, either generated\
-            \ and held within Exoscale KMS, or backed by an external key store ([BETA])."
+            \ and held within Exoscale KMS, or backed by an external key store."
           enum:
           - exoscale-kms
           - external-key-store
@@ -25082,7 +25093,7 @@ components:
           type: boolean
         source:
           description: "Indicates the source of the key material, either generated\
-            \ and held within Exoscale KMS, or backed by an external key store ([BETA])."
+            \ and held within Exoscale KMS, or backed by an external key store."
           enum:
           - exoscale-kms
           - external-key-store
@@ -25225,7 +25236,7 @@ components:
           type: boolean
         source:
           description: "Indicates the source of the key material, either generated\
-            \ and held within Exoscale KMS, or backed by an external key store ([BETA])."
+            \ and held within Exoscale KMS, or backed by an external key store."
           enum:
           - exoscale-kms
           - external-key-store

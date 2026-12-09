@@ -548,7 +548,7 @@ public class ExoscaleApiTest {
     }
     
     /**
-     * [BETA] Connect Key Store
+     * Connect Key Store
      *
      * Connects an External Key Store once its customer-managed XKS proxy passes a health check, then resumes periodic proxy health checks and lets keys backed by this store be used for cryptographic operations.
      *
@@ -1292,7 +1292,7 @@ public class ExoscaleApiTest {
     }
     
     /**
-     * [BETA] Create Key Store
+     * Create Key Store
      *
      * Create an External Key Store after validating the configured customer-managed XKS proxy.
      *
@@ -2194,7 +2194,7 @@ public class ExoscaleApiTest {
     }
     
     /**
-     * [BETA] Delete Key Store
+     * Delete Key Store
      *
      * Deletes an External Key Store when no KMS keys reference it.
      *
@@ -2648,7 +2648,7 @@ public class ExoscaleApiTest {
     }
     
     /**
-     * [BETA] Disconnect Key Store
+     * Disconnect Key Store
      *
      * Disconnects an External Key Store and suspends periodic proxy health checks; keys backed by this store remain intact but cannot be used for cryptographic operations until it is reconnected.
      *
@@ -3843,7 +3843,7 @@ public class ExoscaleApiTest {
     }
     
     /**
-     * [BETA] Get Key Store
+     * Get Key Store
      *
      * Fetch an External Key Store including its latest XKS health observation when available.
      *
@@ -4734,7 +4734,7 @@ public class ExoscaleApiTest {
     }
     
     /**
-     * [BETA] List Key Stores
+     * List Key Stores
      *
      * Lists all key stores configured for an organization.
      *
@@ -6740,7 +6740,7 @@ public class ExoscaleApiTest {
     }
     
     /**
-     * [BETA] Update Key Store
+     * Update Key Store
      *
      * Updates an External Key Store with a new description, endpoint, or credentials.
      *

@@ -153,7 +153,7 @@ public class EncryptRequest {
   }
 
    /**
-   * The Base64-encoded plaintext data you wish to encrypt.
+   * The Base64-encoded plaintext data you wish to encrypt (1-4096 decoded bytes).
    * @return plaintext
   **/
   @javax.annotation.Nonnull

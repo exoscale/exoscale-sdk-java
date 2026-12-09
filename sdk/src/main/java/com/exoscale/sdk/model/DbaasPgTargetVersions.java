@@ -30,6 +30,8 @@ import com.fasterxml.jackson.annotation.JsonValue;
  */
 public enum DbaasPgTargetVersions {
   
+  _19("19"),
+  
   _17("17"),
   
   _15("15"),
