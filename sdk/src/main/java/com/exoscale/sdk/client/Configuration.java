@@ -15,7 +15,7 @@ package com.exoscale.sdk.client;
 
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.4.0")
 public class Configuration {
-    public static final String VERSION = "0.0.5-SNAPSHOT-23db0d5dd1";
+    public static final String VERSION = "0.0.5-SNAPSHOT-6fcfa4f";
 
     private static ApiClient defaultApiClient = new ApiClient();
 

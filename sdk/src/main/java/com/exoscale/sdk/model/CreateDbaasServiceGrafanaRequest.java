@@ -19,6 +19,7 @@ import java.util.StringJoiner;
 import java.util.Objects;
 import java.util.Map;
 import java.util.HashMap;
+import com.exoscale.sdk.model.DbaasGrafanaTargetVersions;
 import com.exoscale.sdk.model.JsonSchemaGrafana;
 import com.exoscale.sdk.model.UpdateDbaasServiceMysqlRequestMaintenance;
 import com.fasterxml.jackson.annotation.JsonInclude;
@@ -43,6 +44,7 @@ import com.fasterxml.jackson.annotation.JsonPropertyOrder;
   CreateDbaasServiceGrafanaRequest.JSON_PROPERTY_MAINTENANCE,
   CreateDbaasServiceGrafanaRequest.JSON_PROPERTY_PLAN,
   CreateDbaasServiceGrafanaRequest.JSON_PROPERTY_TERMINATION_PROTECTION,
+  CreateDbaasServiceGrafanaRequest.JSON_PROPERTY_VERSION,
   CreateDbaasServiceGrafanaRequest.JSON_PROPERTY_FORK_FROM_SERVICE,
   CreateDbaasServiceGrafanaRequest.JSON_PROPERTY_GRAFANA_SETTINGS,
   CreateDbaasServiceGrafanaRequest.JSON_PROPERTY_IP_FILTER
@@ -57,6 +59,9 @@ public class CreateDbaasServiceGrafanaRequest {
 
   public static final String JSON_PROPERTY_TERMINATION_PROTECTION = "termination-protection";
   private Boolean terminationProtection;
+
+  public static final String JSON_PROPERTY_VERSION = "version";
+  private DbaasGrafanaTargetVersions version;
 
   public static final String JSON_PROPERTY_FORK_FROM_SERVICE = "fork-from-service";
   private String forkFromService;
@@ -142,6 +147,31 @@ public class CreateDbaasServiceGrafanaRequest {
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
   public void setTerminationProtection(Boolean terminationProtection) {
     this.terminationProtection = terminationProtection;
+  }
+
+
+  public CreateDbaasServiceGrafanaRequest version(DbaasGrafanaTargetVersions version) {
+    this.version = version;
+    return this;
+  }
+
+   /**
+   * Get version
+   * @return version
+  **/
+  @javax.annotation.Nullable
+  @JsonProperty(JSON_PROPERTY_VERSION)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public DbaasGrafanaTargetVersions getVersion() {
+    return version;
+  }
+
+
+  @JsonProperty(JSON_PROPERTY_VERSION)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+  public void setVersion(DbaasGrafanaTargetVersions version) {
+    this.version = version;
   }
 
 
@@ -255,6 +285,7 @@ public class CreateDbaasServiceGrafanaRequest {
     return Objects.equals(this.maintenance, createDbaasServiceGrafanaRequest.maintenance) &&
         Objects.equals(this.plan, createDbaasServiceGrafanaRequest.plan) &&
         Objects.equals(this.terminationProtection, createDbaasServiceGrafanaRequest.terminationProtection) &&
+        Objects.equals(this.version, createDbaasServiceGrafanaRequest.version) &&
         Objects.equals(this.forkFromService, createDbaasServiceGrafanaRequest.forkFromService) &&
         Objects.equals(this.grafanaSettings, createDbaasServiceGrafanaRequest.grafanaSettings) &&
         equalsNullable(this.ipFilter, createDbaasServiceGrafanaRequest.ipFilter);
@@ -266,7 +297,7 @@ public class CreateDbaasServiceGrafanaRequest {
 
   @Override
   public int hashCode() {
-    return Objects.hash(maintenance, plan, terminationProtection, forkFromService, grafanaSettings, hashCodeNullable(ipFilter));
+    return Objects.hash(maintenance, plan, terminationProtection, version, forkFromService, grafanaSettings, hashCodeNullable(ipFilter));
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -283,6 +314,7 @@ public class CreateDbaasServiceGrafanaRequest {
     sb.append("    maintenance: ").append(toIndentedString(maintenance)).append("\n");
     sb.append("    plan: ").append(toIndentedString(plan)).append("\n");
     sb.append("    terminationProtection: ").append(toIndentedString(terminationProtection)).append("\n");
+    sb.append("    version: ").append(toIndentedString(version)).append("\n");
     sb.append("    forkFromService: ").append(toIndentedString(forkFromService)).append("\n");
     sb.append("    grafanaSettings: ").append(toIndentedString(grafanaSettings)).append("\n");
     sb.append("    ipFilter: ").append(toIndentedString(ipFilter)).append("\n");
@@ -346,6 +378,11 @@ public class CreateDbaasServiceGrafanaRequest {
     // add `termination-protection` to the URL query string
     if (getTerminationProtection() != null) {
       joiner.add(String.format("%stermination-protection%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getTerminationProtection()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
+    }
+
+    // add `version` to the URL query string
+    if (getVersion() != null) {
+      joiner.add(String.format("%sversion%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getVersion()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
     }
 
     // add `fork-from-service` to the URL query string

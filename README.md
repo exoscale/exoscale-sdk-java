@@ -7,7 +7,7 @@ Java SDK for interacting with Exoscale Cloud Services.
 
 - API version: 2.0.0
 
-- Build date: 2026-12-09T09:01:46.160586548+01:00[Europe/Berlin]
+- Build date: 2026-12-12T07:10:14.762884762Z[Etc/UTC]
 
 
 
@@ -32,7 +32,7 @@ Maven users can simply add the below dependency to their `pom.xml` :
 <dependency>
     <groupId>com.exoscale.sdk</groupId>
     <artifactId>sdk</artifactId>
-    <version>0.0.5-SNAPSHOT-23db0d5dd1</version>
+    <version>0.0.5-SNAPSHOT-6fcfa4f</version>
 </dependency>
 ```
 
@@ -42,7 +42,7 @@ Gradle users can add to their `build.gradle` file, and then specify the dependen
 ```groovy
 
 dependencies {
-  implementation 'com.exoscale.sdk:sdk:0.0.5-SNAPSHOT-23db0d5dd1'
+  implementation 'com.exoscale.sdk:sdk:0.0.5-SNAPSHOT-6fcfa4f'
 }
 ```
 
@@ -610,6 +610,7 @@ Class | Method | HTTP request | Description
  - [DbaasExternalEndpointDatadogOutputSettings](sdk/docs/DbaasExternalEndpointDatadogOutputSettings.md)
  - [DbaasExternalEndpointRsyslogOutput](sdk/docs/DbaasExternalEndpointRsyslogOutput.md)
  - [DbaasExternalIntegration](sdk/docs/DbaasExternalIntegration.md)
+ - [DbaasGrafanaTargetVersions](sdk/docs/DbaasGrafanaTargetVersions.md)
  - [DbaasIntegration](sdk/docs/DbaasIntegration.md)
  - [DbaasIntegrationSettingsDatadog](sdk/docs/DbaasIntegrationSettingsDatadog.md)
  - [DbaasIntegrationType](sdk/docs/DbaasIntegrationType.md)

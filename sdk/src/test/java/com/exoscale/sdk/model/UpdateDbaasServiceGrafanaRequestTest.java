@@ -70,6 +70,14 @@ public class UpdateDbaasServiceGrafanaRequestTest {
     }
 
     /**
+     * Test the property 'version'
+     */
+    @Test
+    public void versionTest() {
+        // TODO: test version
+    }
+
+    /**
      * Test the property 'grafanaSettings'
      */
     @Test

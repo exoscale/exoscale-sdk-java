@@ -43,6 +43,7 @@ import com.fasterxml.jackson.annotation.JsonPropertyOrder;
   UpdateDbaasServiceGrafanaRequest.JSON_PROPERTY_MAINTENANCE,
   UpdateDbaasServiceGrafanaRequest.JSON_PROPERTY_PLAN,
   UpdateDbaasServiceGrafanaRequest.JSON_PROPERTY_TERMINATION_PROTECTION,
+  UpdateDbaasServiceGrafanaRequest.JSON_PROPERTY_VERSION,
   UpdateDbaasServiceGrafanaRequest.JSON_PROPERTY_GRAFANA_SETTINGS,
   UpdateDbaasServiceGrafanaRequest.JSON_PROPERTY_IP_FILTER
 })
@@ -56,6 +57,9 @@ public class UpdateDbaasServiceGrafanaRequest {
 
   public static final String JSON_PROPERTY_TERMINATION_PROTECTION = "termination-protection";
   private Boolean terminationProtection;
+
+  public static final String JSON_PROPERTY_VERSION = "version";
+  private String version;
 
   public static final String JSON_PROPERTY_GRAFANA_SETTINGS = "grafana-settings";
   private JsonSchemaGrafana grafanaSettings;
@@ -138,6 +142,31 @@ public class UpdateDbaasServiceGrafanaRequest {
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
   public void setTerminationProtection(Boolean terminationProtection) {
     this.terminationProtection = terminationProtection;
+  }
+
+
+  public UpdateDbaasServiceGrafanaRequest version(String version) {
+    this.version = version;
+    return this;
+  }
+
+   /**
+   * Grafana major version
+   * @return version
+  **/
+  @javax.annotation.Nullable
+  @JsonProperty(JSON_PROPERTY_VERSION)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public String getVersion() {
+    return version;
+  }
+
+
+  @JsonProperty(JSON_PROPERTY_VERSION)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+  public void setVersion(String version) {
+    this.version = version;
   }
 
 
@@ -226,6 +255,7 @@ public class UpdateDbaasServiceGrafanaRequest {
     return Objects.equals(this.maintenance, updateDbaasServiceGrafanaRequest.maintenance) &&
         Objects.equals(this.plan, updateDbaasServiceGrafanaRequest.plan) &&
         Objects.equals(this.terminationProtection, updateDbaasServiceGrafanaRequest.terminationProtection) &&
+        Objects.equals(this.version, updateDbaasServiceGrafanaRequest.version) &&
         Objects.equals(this.grafanaSettings, updateDbaasServiceGrafanaRequest.grafanaSettings) &&
         equalsNullable(this.ipFilter, updateDbaasServiceGrafanaRequest.ipFilter);
   }
@@ -236,7 +266,7 @@ public class UpdateDbaasServiceGrafanaRequest {
 
   @Override
   public int hashCode() {
-    return Objects.hash(maintenance, plan, terminationProtection, grafanaSettings, hashCodeNullable(ipFilter));
+    return Objects.hash(maintenance, plan, terminationProtection, version, grafanaSettings, hashCodeNullable(ipFilter));
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -253,6 +283,7 @@ public class UpdateDbaasServiceGrafanaRequest {
     sb.append("    maintenance: ").append(toIndentedString(maintenance)).append("\n");
     sb.append("    plan: ").append(toIndentedString(plan)).append("\n");
     sb.append("    terminationProtection: ").append(toIndentedString(terminationProtection)).append("\n");
+    sb.append("    version: ").append(toIndentedString(version)).append("\n");
     sb.append("    grafanaSettings: ").append(toIndentedString(grafanaSettings)).append("\n");
     sb.append("    ipFilter: ").append(toIndentedString(ipFilter)).append("\n");
     sb.append("}");
@@ -315,6 +346,11 @@ public class UpdateDbaasServiceGrafanaRequest {
     // add `termination-protection` to the URL query string
     if (getTerminationProtection() != null) {
       joiner.add(String.format("%stermination-protection%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getTerminationProtection()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
+    }
+
+    // add `version` to the URL query string
+    if (getVersion() != null) {
+      joiner.add(String.format("%sversion%s=%s", prefix, suffix, URLEncoder.encode(String.valueOf(getVersion()), StandardCharsets.UTF_8).replaceAll("\\+", "%20")));
     }
 
     // add `grafana-settings` to the URL query string

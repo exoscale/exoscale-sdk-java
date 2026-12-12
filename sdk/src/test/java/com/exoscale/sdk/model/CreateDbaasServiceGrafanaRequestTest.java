@@ -13,6 +13,7 @@
 
 package com.exoscale.sdk.model;
 
+import com.exoscale.sdk.model.DbaasGrafanaTargetVersions;
 import com.exoscale.sdk.model.JsonSchemaGrafana;
 import com.exoscale.sdk.model.UpdateDbaasServiceMysqlRequestMaintenance;
 import com.fasterxml.jackson.annotation.JsonInclude;
@@ -67,6 +68,14 @@ public class CreateDbaasServiceGrafanaRequestTest {
     @Test
     public void terminationProtectionTest() {
         // TODO: test terminationProtection
+    }
+
+    /**
+     * Test the property 'version'
+     */
+    @Test
+    public void versionTest() {
+        // TODO: test version
     }
 
     /**

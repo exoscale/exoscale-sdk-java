@@ -14080,6 +14080,12 @@ components:
           description: Opensearch password
           type: string
       type: object
+    dbaas-grafana-target-versions:
+      enum:
+      - "12"
+      - "13"
+      - "11"
+      type: string
     access-key-resource:
       description: Access key resource
       properties:
@@ -32892,6 +32898,9 @@ components:
         termination-protection:
           description: Service is protected against termination and powering off
           type: boolean
+        version:
+          description: Grafana major version
+          type: string
         grafana-settings:
           $ref: '#/components/schemas/json-schema-grafana'
         ip-filter:
@@ -32913,6 +32922,8 @@ components:
         termination-protection:
           description: Service is protected against termination and powering off
           type: boolean
+        version:
+          $ref: '#/components/schemas/dbaas-grafana-target-versions'
         fork-from-service:
           maxLength: 63
           minLength: 0

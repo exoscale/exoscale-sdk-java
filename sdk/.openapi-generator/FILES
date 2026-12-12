@@ -140,6 +140,7 @@ docs/DbaasExternalEndpointDatadogOutput.md
 docs/DbaasExternalEndpointDatadogOutputSettings.md
 docs/DbaasExternalEndpointRsyslogOutput.md
 docs/DbaasExternalIntegration.md
+docs/DbaasGrafanaTargetVersions.md
 docs/DbaasIntegration.md
 docs/DbaasIntegrationSettingsDatadog.md
 docs/DbaasIntegrationType.md
@@ -755,6 +756,7 @@ src/main/java/com/exoscale/sdk/model/DbaasExternalEndpointDatadogOutput.java
 src/main/java/com/exoscale/sdk/model/DbaasExternalEndpointDatadogOutputSettings.java
 src/main/java/com/exoscale/sdk/model/DbaasExternalEndpointRsyslogOutput.java
 src/main/java/com/exoscale/sdk/model/DbaasExternalIntegration.java
+src/main/java/com/exoscale/sdk/model/DbaasGrafanaTargetVersions.java
 src/main/java/com/exoscale/sdk/model/DbaasIntegration.java
 src/main/java/com/exoscale/sdk/model/DbaasIntegrationSettingsDatadog.java
 src/main/java/com/exoscale/sdk/model/DbaasIntegrationType.java
